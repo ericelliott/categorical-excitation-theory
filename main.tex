@@ -1,0 +1,183 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{conjecture}[proposition]{Conjecture}
+\title{Categorical Excitation Theory\\Parametric Observation of a Timeless Relational Field}
+\author{Eric Elliott}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We propose that all physical phenomena are excitations of a single, timeless, potentially infinite-dimensional relational field. Matter, forces, and spacetime emerge from interference and dimensional cross-talk. Parametric categorical lenses select potentially high-dimensional sections of this fixed reality, with time an unprivileged dimension. We formalize compositional observation, reconstruction and apparent dynamics, and prove conditional results connecting hidden degrees of freedom to effective interactions, configuration-dependent response, spectral dimensionality and Lorentzian signatures. Quantum nonseparability illustrates how restricted observations can obscure relational unity. The framework aims to recover physical laws from minimal relational principles; the results establish mathematical mechanisms rather than a completed unification.
+\end{abstract}
+\section{Introduction}
+The central hypothesis is that the universe is one fixed relational structure. Its dimensions need not be spatial, finite in number, or assigned physical properties in advance. Excitation patterns and their interactions are intrinsic relations, while observable phenomena are sections selected by an observational lens. Time does not elapse at the fundamental level.
+
+A torus illustrates the distinction between observed and underlying connectivity: a planar section may consist of two disconnected circles even though the torus is connected. The physical conjecture generalizes this elementary observation to arbitrary-dimensional sections of a single reality. The torus is an analogy, not a derivation of quantum correlations.
+
+The methodological primitive is a categorical lens: its setter selects another section, never mutating the field. Comparing compatible sections and identifying invariants is the proposed means of investigating the field's apparent dynamics. We use established mathematical abstractions wherever possible. The physical hypothesis is distinct from the standard mathematical results used to explore it.
+
+\section{Parametric categorical observation}
+Let $\mathcal C$ be a category with finite products, $F$ a field object, and $\Theta$ a parameter object. Write $S=F\times\Theta$. In internal product notation define
+\[
+g(\phi,\theta)=\theta,\qquad p((\phi,\theta),\eta)=(\phi,\eta).
+\]
+A readout $R:S\to V$ assigns observations to sections. The getter selects the section descriptor; the readout need not be invertible. For variable section types one may use a family $V\to\Theta$ and a readout over $\Theta$.
+\begin{proposition}[Lens laws and field invariance]
+The product lens satisfies GetPut, PutGet and PutPut, and preserves the field projection.
+\end{proposition}
+\begin{proof}
+Direct substitution gives $p(s,g(s))=s$, $g(p(s,\eta))=\eta$, and $p(p(s,\eta),\zeta)=p(s,\zeta)$. Both $s$ and $p(s,\eta)$ have first coordinate $\phi$. These identities are equations of morphisms, not physical update events.
+\end{proof}
+\begin{proposition}[Composition]
+For lawful lenses $(g,p):S\to A$ and $(h,q):A\to B$, their composite has getter $h\circ g$ and setter $r(s,b)=p(s,q(g(s),b))$, and is lawful.
+\end{proposition}
+\begin{proof}
+GetPut follows from $q(g(s),h(g(s)))=g(s)$ and then GetPut for $p$. PutGet follows from $g(p(s,a))=a$ and PutGet for $q$. For PutPut, expand $r(r(s,b),c)$, substitute $g(r(s,b))=q(g(s),b)$, then apply PutPut first to $p$ and then to $q$ to obtain $r(s,c)$.
+\end{proof}
+\begin{proposition}[Observational equivalence]
+For a family of readouts $R_\theta:F\to V_\theta$ in sets, define $\phi\sim\psi$ iff $R_\theta(\phi)=R_\theta(\psi)$ for every admissible $\theta$. The joint readout induces an injection from $F/{\sim}$ into $\prod_\theta V_\theta$.
+\end{proposition}
+\begin{proof}
+Equality in every component is an equivalence relation. The induced map is well-defined and two classes with equal images coincide by definition.
+\end{proof}
+Thus reconstruction of the field requires a separating family, not merely a lawful lens.
+\begin{proposition}[Local reconstruction]
+For a sheaf $\mathcal F$ on a space $X$ and open cover $(U_i)$, compatible local sections $s_i\in\mathcal F(U_i)$ determine a unique global section.
+\end{proposition}
+\begin{proof}
+This is precisely the existence and uniqueness clause of the sheaf axiom: agreement on every $U_i\cap U_j$ permits unique gluing.
+\end{proof}
+Physical observations need not satisfy this axiom; in particular, contextual outcomes cannot in general be glued into a global classical assignment.
+
+\section{Apparent dynamics and dimensional neutrality}
+For differentiable readouts and a smooth parameter curve $\theta(u)$,
+\[
+O(u)=R(\phi,\theta(u)),\qquad
+O'(u)=D_\theta R(\phi,\theta(u))\theta'(u).
+\]
+\begin{proposition}[Reparameterization]
+Under $u=f(v)$, the observed derivative transforms as $dO/dv=(dO/du)f'(v)$.
+\end{proposition}
+\begin{proof}
+Apply the chain rule to $O\circ f$. No derivative of the fixed field $\phi$ is involved.
+\end{proof}
+This establishes parameter-dependent variation, not the emergence of a physical clock or causal order.
+\begin{proposition}[Symmetry and observational invariance]
+If a group acts on $F$ and $\Theta$ and $R(k\phi,k\theta)=R(\phi,\theta)$ for all $k$, the joint readout factors through the orbit space.
+\end{proposition}
+\begin{proof}
+The readout is constant on each orbit, so its value defines a unique function on the quotient.
+\end{proof}
+Axis neutrality is a hypothesis about fundamental laws; particular configurations may break symmetry. A physically distinguished time direction must be derived rather than inserted.
+
+\section{Dimensional cross-talk}
+\begin{proposition}[Hidden coupling]
+For real symmetric $A,D$ with $D$ positive definite, let
+\[
+S(x,y)=\tfrac12x^TAx+x^TBy+\tfrac12y^TDy.
+\]
+Minimizing over $y$ yields $S_{\rm eff}(x)=\tfrac12x^T(A-BD^{-1}B^T)x$.
+\end{proposition}
+\begin{proof}
+Complete the square:
+\[
+S=\tfrac12(y+D^{-1}B^Tx)^TD(y+D^{-1}B^Tx)
++\tfrac12x^T(A-BD^{-1}B^T)x.
+\]
+The first term has unique minimum zero.
+\end{proof}
+For $A=3I_2$, $B=(1,1)^T$, $D=1$, the reduced matrix is $\left(\begin{smallmatrix}2&-1\\-1&2\end{smallmatrix}\right)$ with eigenvalues $1,3$. Independent visible coordinates acquire stable coupling.
+\begin{proposition}[Stability]
+The full block Hessian is positive definite iff $D$ and its Schur complement are positive definite, assuming $D>0$.
+\end{proposition}
+\begin{proof}
+The completed square is a sum of positive quadratic forms under an invertible triangular coordinate change. Necessity follows by restricting to $x=0$ and to $y=-D^{-1}B^Tx$.
+\end{proof}
+\begin{proposition}[Nonlinear response]
+For a smooth functional $S(x,y)$ with $S_y=0$ and invertible $S_{yy}$ at a point, the locally stationary branch $y(x)$ has reduced Hessian
+\[
+D^2S_{\rm eff}=S_{xx}-S_{xy}S_{yy}^{-1}S_{yx}.
+\]
+\end{proposition}
+\begin{proof}
+The implicit function theorem gives $Dy=-S_{yy}^{-1}S_{yx}$. Since $S_y=0$ along the branch, $DS_{\rm eff}=S_x$. Differentiate once more and substitute.
+\end{proof}
+A stable nonlinear example is $S=\frac12(x^2+y^2)+\frac14(x+y)^4$. Its Hessian is $I+3(x+y)^2\mathbf 1\mathbf 1^T>0$. The reduced Hessian is $(1+6z^2)/(1+3z^2)$, where $z=x+y(x)$, and varies with configuration. A response Hessian is not automatically a spacetime metric.
+
+\section{Spectral excitations and effective dimension}
+\begin{proposition}[Mode coupling]
+For a real orthonormal eigenbasis $e_i$ of a self-adjoint operator with discrete spectrum $\lambda_i$, a finite expansion $\phi=\sum_i a_i e_i$ diagonalizes the quadratic energy. A cubic interaction $\int\phi^3$ has coefficients $C_{ijk}=\int e_i e_j e_k$, whenever the integrals exist.
+\end{proposition}
+\begin{proof}
+Orthonormality gives $\langle\phi,L\phi\rangle=\sum_i\lambda_i a_i^2$. Expanding the cube and integrating the finite sum gives $\sum_{ijk}C_{ijk}a_i a_j a_k$.
+\end{proof}
+Discrete modes and overlap couplings provide mechanisms for excitation labels and interactions. They do not alone establish quantum energy quantization or identify physical particle species.
+\begin{proposition}[Spectral dimension of a lattice]
+For the nearest-neighbor Laplacian on $\mathbb Z^d$, the return heat kernel satisfies $K(t)\sim(4\pi t)^{-d/2}$ as $t\to\infty$.
+\end{proposition}
+\begin{proof}
+Fourier transformation gives
+\[
+K(t)=(2\pi)^{-d}\int_{[-\pi,\pi]^d}
+e^{-2t\sum_j(1-\cos k_j)}\,dk.
+\]
+Rescale $k=t^{-1/2}q$. The exponent converges to $-|q|^2$ and is bounded above by $-c|q|^2$ for some $c>0$ on the rescaled domain. Dominated convergence and the Gaussian integral give the result.
+\end{proof}
+The exponent recovers dimension from connectivity without assigning coordinates to the observation. Explaining why physical observations exhibit three spatial dimensions remains open.
+
+\section{Emergent signature}
+Consider an auxiliary Euclidean scalar model with action density $f(X)$, $X=|\nabla\phi|^2$.
+\begin{proposition}[Principal symbol]
+The linearized Euler--Lagrange operator has principal symbol proportional to
+\[
+G^{ab}=f'(X)\delta^{ab}+2f''(X)\partial^a\phi\partial^b\phi.
+\]
+For $f(X)=X-\lambda X^2$, $\lambda>0$, this has one negative and all other eigenvalues positive when $1/6<\lambda X<1/2$.
+\end{proposition}
+\begin{proof}
+The Euler--Lagrange equation is $\partial_a(f'(X)\partial^a\phi)=0$. Linearize the flux with respect to $\partial_b\phi$. Vectors perpendicular to $\nabla\phi$ have eigenvalue $f'(X)=1-2\lambda X$, while the parallel direction has eigenvalue $f'(X)+2Xf''(X)=1-6\lambda X$. The stated interval gives the signs.
+\end{proof}
+This demonstrates signature emergence in an auxiliary model, not stable physical spacetime. The density is unbounded below, and a background gradient is assumed. Universal causal cones and gravitational dynamics remain to be derived.
+
+\section{Quantum nonseparability}
+In finite-dimensional Hilbert spaces, states are morphisms $I\to A\otimes B$ in a dagger compact category.
+\begin{proposition}[Pure-state nonseparability]
+A bipartite pure state is a product iff its reduced density operator has rank one.
+\end{proposition}
+\begin{proof}
+The Schmidt decomposition is $\sum_i s_i u_i\otimes v_i$, with positive Schmidt coefficients on its support. The reduced density operator has eigenvalues $s_i^2$. Rank one is equivalent to one nonzero coefficient, hence a product.
+\end{proof}
+\begin{proposition}[No-signaling]
+For any density operator $\rho_{AB}$ and local POVMs $(M_s)$ and $(N_t)$, the marginal distribution of $s$ is independent of the choice of $(N_t)$.
+\end{proposition}
+\begin{proof}
+By the Born rule and POVM completeness,
+\[
+\sum_t\operatorname{tr}[\rho_{AB}(M_s\otimes N_t)]
+=\operatorname{tr}[\rho_{AB}(M_s\otimes I)].
+\]
+\end{proof}
+\begin{proposition}[Bell correlations]
+For the spin singlet, $P(s,t|a,b)=(1-st\,a\cdot b)/4$. Suitable settings attain CHSH magnitude $2\sqrt2$, whereas any joint classical assignment obeys magnitude at most $2$.
+\end{proposition}
+\begin{proof}
+The singlet density matrix is $(I\otimes I-\sum_i\sigma_i\otimes\sigma_i)/4$. Insert the projectors $(I+s\,a\cdot\sigma)/2$ and $(I+t\,b\cdot\sigma)/2$ and use Pauli trace orthogonality. This gives the probability and correlation $E=-a\cdot b$. Choose orthogonal $a,a'$ and $b=(a+a')/\sqrt2$, $b'=(a-a')/\sqrt2$. The CHSH expression has magnitude $2\sqrt2$. For deterministic signs $A,A',B,B'$, $A(B+B')+A'(B-B')$ is always $\pm2$; averaging preserves the bound.
+\end{proof}
+These results assume the standard quantum formalism. A fixed global field cannot be identified with a joint classical assignment to all measurement outcomes under Bell's assumptions. A viable CET must specify contextual readouts and recover the Born rule rather than simply assume it.
+
+\section{Research program}
+\begin{conjecture}
+Physical matter, interactions and causal geometry arise from excitation invariants and cross-talk within one timeless relational field, observed through admissible parametric categorical lenses.
+\end{conjecture}
+The remaining tasks are to specify the field category and global constraint, derive the admissible observation family, recover quantum probabilities and quantization, explain effective dimensionality and Lorentz symmetry, and derive particle properties, conservation laws and gravitational dynamics. Known physical results are benchmarks for explanatory compression. Distinguishing empirical predictions are required to discriminate between empirically inequivalent models.
+
+\begin{thebibliography}{9}
+\bibitem{maclane} S. Mac Lane, \emph{Categories for the Working Mathematician}, 2nd ed., Springer, 1998.
+\bibitem{lenses} J. N. Foster et al., Combinators for bidirectional tree transformations, ACM Transactions on Programming Languages and Systems 29(3), 2007.
+\bibitem{bell} J. S. Bell, On the Einstein Podolsky Rosen paradox, Physics 1, 195--200, 1964.
+\bibitem{chsh} J. F. Clauser et al., Proposed experiment to test local hidden-variable theories, Physical Review Letters 23, 880--884, 1969.
+\bibitem{abramsky} S. Abramsky and A. Brandenburger, The sheaf-theoretic structure of non-locality and contextuality, New Journal of Physics 13, 113036, 2011.
+\end{thebibliography}
+\end{document}
