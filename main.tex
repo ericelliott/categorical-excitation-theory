@@ -51,6 +51,53 @@ This is precisely the existence and uniqueness clause of the sheaf axiom: agreem
 \end{proof}
 Physical observations need not satisfy this axiom; in particular, contextual outcomes cannot in general be glued into a global classical assignment.
 
+\section{Operational completion and empirical identifiability}
+The parameter lens and physical readout are distinct structures. The product lens alone constrains no probability distribution. We therefore specify a testable quantum realization without identifying it with the full ontology.
+
+Let $\mathcal H$ be a complex Hilbert space, not necessarily finite-dimensional. Use a category of unital operator algebras with unital completely positive maps in the Heisenberg direction for operational composition. A fixed state $\omega$ is a positive normalized linear functional on a global algebra $\mathcal A$. For normal states on $B(\mathcal H)$ it has the form $\omega(A)=\operatorname{tr}(\rho A)$ with positive trace-class $\rho$ of trace one. Neither a preferred basis nor a tensor factorization is assumed globally. A change of representation transports both state and effects; it does not identify all physically different configurations. Infinite-dimensional Hilbert spaces are not assumed dagger compact.
+
+A context $\theta$ specifies an admissible embedding or channel $j_\theta:\mathcal A_\theta\to\mathcal A$ and a finite measurement $(E_i)$ of positive effects summing to identity. Its readout is
+\[
+p(i|\theta)=\omega(j_\theta(E_i)).
+\]
+This is a conditional operational realization. Positivity, normalization, linearity and the admissible context maps are additional assumptions, not consequences of lens laws.
+\begin{proposition}[Readout from refinement consistency]
+Suppose a probability assignment $w$ on effects of a unital $C^*$-algebra is nonnegative, normalized at identity, independent of the POVM containing an effect, and additive under coarse-graining whenever $E+F\le I$. Then it extends uniquely to a positive normalized linear functional.
+\end{proposition}
+\begin{proof}
+Additivity gives $w(0)=0$, monotonicity and rational homogeneity on effects by subdivision. Monotonicity and rational approximation give real homogeneity on $[0,1]$. For positive $A$, define $\omega(A)=c w(A/c)$ for $c\ge\|A\|$, $c>0$; homogeneity makes this independent of $c$. Scaling two positive operators by a common sufficiently large $c$ proves additivity on the positive cone. Extend by differences to self-adjoint operators and by complex linearity to the algebra. Positivity and normalization follow from construction; the positive cone spans the algebra, proving uniqueness.
+\end{proof}
+Normality is an additional regularity assumption in infinite dimension. The refinement postulate concerns operationally identical effects, not predetermined outcomes across incompatible contexts. It is substantive and must be tested or justified; this result does not derive the Hilbert-space effect structure itself.
+
+\begin{proposition}[Compatible restrictions and no-signaling]
+If two local effect families commute in the global algebra and each sums to identity, their products form a joint POVM and its marginals are independent of the other family's choice.
+\end{proposition}
+\begin{proof}
+Products of commuting positive operators are positive. Summing over both indices yields identity; summing over one yields the other effect by distributivity. Apply $\omega$.
+\end{proof}
+Commutation is a locality condition to be justified physically, not a consequence of global unity.
+
+\begin{proposition}[Fixed-source histories]
+For a finite sequence of quantum instruments with completely positive trace-nonincreasing outcome maps $\mathcal I_{a|x}$ whose sums are trace-preserving, define
+\[
+E_{\mathbf a|\mathbf x}=\mathcal I_{a_1|x_1}^*\circ\cdots\circ
+\mathcal I_{a_n|x_n}^*(I).
+\]
+These effects form a POVM for each fixed setting sequence. Their readout from a fixed initial state reproduces sequential instrument probabilities.
+\end{proposition}
+\begin{proof}
+Complete positivity preserves positivity. Summing from the last outcome backwards uses unitality of each summed adjoint, giving identity. Trace duality gives the usual sequential probability. No source mutation is required in this representation.
+\end{proof}
+The sequence encodes operational order; this construction does not derive that order or establish a universal timeless history. Distinct preparations may be represented by conditional states on a common algebra, but a direct sum of separately fitted preparations is not explanatory unification.
+
+\begin{proposition}[Held-out linear identifiability]
+In finite dimension, let $W$ be the real span of training effects and identity. If a held-out effect $E$ lies in $W$, its expectation is fixed by exact training expectations. If $E\notin W$, there exist two density operators agreeing on training effects but disagreeing on $E$.
+\end{proposition}
+\begin{proof}
+The first claim follows by linearity. For the second, take the nonzero Hilbert--Schmidt residual $D=E-P_W E$. It is Hermitian and traceless. For sufficiently small $\epsilon>0$, $\rho_\pm=I/d\pm\epsilon D$ are positive trace-one operators. Their training expectations coincide, while their held-out expectations differ by $2\epsilon\operatorname{tr}(D^2)>0$.
+\end{proof}
+Consequently, unrestricted hidden dimensionality cannot be used as a free fitting parameter. Empirical tests must freeze the effective algebra, context maps, state family, calibration and noise model before evaluating held-out data. Compare predictive likelihood with standard quantum mechanics using the same information and with an appropriate classical baseline. A result inside the shared quantum model class validates operational consistency only. A distinct CET constraint or prediction is necessary for discriminatory testing.
+
 \section{Apparent dynamics and dimensional neutrality}
 For differentiable readouts and a smooth parameter curve $\theta(u)$,
 \[
@@ -108,7 +155,7 @@ A stable nonlinear example is $S=\frac12(x^2+y^2)+\frac14(x+y)^4$. Its Hessian i
 
 \section{Spectral excitations and effective dimension}
 \begin{proposition}[Mode coupling]
-For a real orthonormal eigenbasis $e_i$ of a self-adjoint operator with discrete spectrum $\lambda_i$, a finite expansion $\phi=\sum_i a_i e_i$ diagonalizes the quadratic energy. A cubic interaction $\int\phi^3$ has coefficients $C_{ijk}=\int e_i e_j e_k$, whenever the integrals exist.
+For a real orthonormal eigenbasis $e_i$ of a self-adjoint operator on a function space with discrete spectrum $\lambda_i$, a finite expansion $\phi=\sum_i a_i e_i$ diagonalizes the quadratic energy. A cubic interaction $\int\phi^3$ has coefficients $C_{ijk}=\int e_i e_j e_k$, whenever the integrals exist.
 \end{proposition}
 \begin{proof}
 Orthonormality gives $\langle\phi,L\phi\rangle=\sum_i\lambda_i a_i^2$. Expanding the cube and integrating the finite sum gives $\sum_{ijk}C_{ijk}a_i a_j a_k$.
@@ -125,7 +172,7 @@ e^{-2t\sum_j(1-\cos k_j)}\,dk.
 \]
 Rescale $k=t^{-1/2}q$. The exponent converges to $-|q|^2$ and is bounded above by $-c|q|^2$ for some $c>0$ on the rescaled domain. Dominated convergence and the Gaussian integral give the result.
 \end{proof}
-The exponent recovers dimension from connectivity without assigning coordinates to the observation. Explaining why physical observations exhibit three spatial dimensions remains open.
+The exponent recovers dimension from connectivity in this specified lattice model; the lattice itself is an input. The heat parameter is auxiliary, not physical time. Explaining why physical observations exhibit three spatial dimensions remains open.
 
 \section{Emergent signature}
 Consider an auxiliary Euclidean scalar model with action density $f(X)$, $X=|\nabla\phi|^2$.
@@ -171,7 +218,7 @@ These results assume the standard quantum formalism. A fixed global field cannot
 \begin{conjecture}
 Physical matter, interactions and causal geometry arise from excitation invariants and cross-talk within one timeless relational field, observed through admissible parametric categorical lenses.
 \end{conjecture}
-The remaining tasks are to specify the field category and global constraint, derive the admissible observation family, recover quantum probabilities and quantization, explain effective dimensionality and Lorentz symmetry, and derive particle properties, conservation laws and gravitational dynamics. Known physical results are benchmarks for explanatory compression. Distinguishing empirical predictions are required to discriminate between empirically inequivalent models.
+The remaining tasks are to specify the fundamental field category and global constraint, justify the operational effect and refinement assumptions, derive the admissible observation family and quantization, explain effective dimensionality and Lorentz symmetry, and derive particle properties, conservation laws and gravitational dynamics. Known physical results are benchmarks for explanatory compression. Distinguishing empirical predictions are required to discriminate between empirically inequivalent models.
 
 \begin{thebibliography}{9}
 \bibitem{maclane} S. Mac Lane, \emph{Categories for the Working Mathematician}, 2nd ed., Springer, 1998.
