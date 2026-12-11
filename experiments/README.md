@@ -1,0 +1,42 @@
+# Quantum lens benchmarks
+
+## Reproduction
+
+Python 3.10+ and NumPy are required.
+
+    python -m pip install numpy
+    python experiments/quantum_lenses.py
+
+The deterministic local run produced 348 passing assertions, zero failures, with absolute tolerance 1e-10 and zero relative tolerance. No random sampling or fitting is used.
+
+## Model
+
+The fixed source is a density operator rho. The lens parameter is a POVM (a tuple of positive effects summing to identity). The setter replaces only the context; the readout is Tr(rho E_i). Unitary changes of measurement basis are represented by conjugating effects. The code treats arrays as immutable by convention; the frozen dataclass does not enforce deep immutability.
+
+## Benchmarks
+
+- Lens laws: four assertions.
+- Interference and open interferometer: 33 phase points.
+- Partial which-path marking: three marker overlaps at each phase.
+- Quantum eraser: unconditional uniform distribution and complementary conditional fringes at 33 phases.
+- CHSH: ideal singlet value 2 sqrt(2).
+- No-signaling: both marginals across 25 setting pairs.
+- Peres-Mermin contextuality: six commuting contexts, parity contradiction.
+- Rabi oscillation: 17 rotation angles.
+- Quantum Zeno: five measurement counts; conditional survival uses the standard repeated projective measurement assumption.
+- Entanglement swapping: joint Bell-basis probabilities for two initially entangled pairs.
+
+## Empirical anchors
+
+These are ideal theoretical benchmarks of experimentally studied phenomena, not a fit to raw experimental data. Relevant experimental literature includes:
+
+- Tonomura et al., Demonstration of single-electron buildup of an interference pattern, American Journal of Physics 57, 117 (1989), https://doi.org/10.1119/1.16104
+- Hensen et al., Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres, Nature 526, 682 (2015), https://doi.org/10.1038/nature15759
+- Kirchmair et al., State-independent experimental test of quantum contextuality, Nature 460, 494 (2009), https://doi.org/10.1038/nature08172
+- Kim et al., A delayed choice quantum eraser, Physical Review Letters 84, 1 (2000), https://doi.org/10.1103/PhysRevLett.84.1
+- Itano et al., Quantum Zeno effect, Physical Review A 41, 2295 (1990), https://doi.org/10.1103/PhysRevA.41.2295
+- Pan et al., Experimental entanglement swapping, Physical Review Letters 80, 3891 (1998), https://doi.org/10.1103/PhysRevLett.80.3891
+
+## Interpretation and limitations
+
+The common lens interface reproduces the ideal quantum predictions without changing its source during readout. This is a consistency demonstration using standard quantum mechanics, not a derivation of Hilbert spaces, the Born rule, tensor products, unitary dynamics, or measurement instruments from CET. The Zeno benchmark assumes conditional projection and is not a full history-space construction. Each preparation has its own fixed density operator; a single universal field encompassing all preparations has not been constructed. No experimental raw data, noise model, uncertainty analysis, or independent empirical discrimination is included. A classical joint assignment to all contextual outcomes is excluded by the Bell and Peres-Mermin results under their respective assumptions.
