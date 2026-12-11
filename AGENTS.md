@@ -20,6 +20,15 @@ Learn the field. Move the lens. Predict the observation.
 - Favor explanatory compression and cross-experiment reuse over lookup tables or independent regressions. Treat kernels, bases, rank penalties and coordinate alignment as modeling priors, not deductions from CET.
 - Audit identifiability, including joint field/lens ambiguity. Report equivalence classes or prediction bounds when observations underdetermine the field.
 
+## Assumption gate (mandatory)
+
+- Before reconstruction, enumerate every structural assumption and its source: CET deduction, calibrated observation, empirically tested hypothesis, or unverified modeling prior. Do not use unverified priors to construct the canonical field.
+- Derive admissible function classes from relational constraints before choosing a representation or optimization method. Do not impose kernels, Fourier modes, stationarity, linearity, unitarity, low rank, coordinate metrics, regularization or search bounds simply to make fitting possible.
+- Treat hyperparameters as unresolved constraints unless they have independent justification. Prefer parameter-free feasibility and exact consequences; measurement uncertainties and experimental calibration are inputs, not tuning knobs.
+- Reconstruct the feasible relational algebra and its positive functionals first, where observations support them. Derive a Hilbert realization from those constraints when possible; preserve unknown moments and alternative compatible extensions. Never infer a global classical event algebra from local compatible records.
+- If the foundational axioms and empirical constraints cannot determine a prediction, return the admissible prediction set and an explicit nonidentifiability result. A convenient completion, smooth interpolation or numerical success does not repair a missing physical axiom.
+- Keep partial reconstructions and hypothesis tests separate from the qualified base field. Never promote a candidate solely because it has no tunable hyperparameters or passes an ordinary counting identity.
+
 ## Qualification
 
 - Require an explicit trace from each empirically learned invariant through the mathematical morphism to the predicted observation. Lens laws alone provide no physical predictive constraint.
