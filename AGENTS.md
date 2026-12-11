@@ -2,7 +2,7 @@
 
 Relational invariants are the primary objects of reconstruction. Learn intrinsic relational functions from empirical constraints within CET's Hilbert-space and categorical architecture. Predictions must be derived by composing admissible morphisms and selecting sections of the reconstructed invariant field. A generic interpolator, lookup table, or collection of independent regressions is not a CET realization, even if it predicts accurately.
 
-Use the [fix skill](.agents/skills/fix/SKILL.md) for all mathematical, reconstruction, and empirical prediction work. Invoke /review to identify violations and incorrect predictions, /revise to resolve them, and /fix to iterate both until important actionable issues are resolved or explicitly blocked. Run /fix before declaring a reconstruction or backtest complete. Preserve failures and use fresh held-out data for confirmation.
+Use [review](.agents/skills/review/SKILL.md), [revise](.agents/skills/revise/SKILL.md), and [fix](.agents/skills/fix/SKILL.md) for all mathematical, reconstruction, and empirical prediction work. Invoke /review to identify violations and incorrect predictions, /revise to resolve them, and /fix to iterate both until important actionable issues are resolved or explicitly blocked. Run /fix before declaring a reconstruction or backtest complete. Preserve failures and use fresh held-out data for confirmation.
 
 # Empirical methodology
 
@@ -19,6 +19,13 @@ Learn the field. Move the lens. Predict the observation.
 - Investigate Gram structure, operator spectra, invariant subspaces and reusable morphisms to discover intrinsic relational functions. Do not equate representational rank with physical dimension.
 - Favor explanatory compression and cross-experiment reuse over lookup tables or independent regressions. Treat kernels, bases, rank penalties and coordinate alignment as modeling priors, not deductions from CET.
 - Audit identifiability, including joint field/lens ambiguity. Report equivalence classes or prediction bounds when observations underdetermine the field.
+
+## Qualification
+
+- Require an explicit trace from each empirically learned invariant through the mathematical morphism to the predicted observation. Lens laws alone provide no physical predictive constraint.
+- Keep apparatus coordinate charts distinct until a calibrated map or learned intertwiner is independently justified. One serialized object, shared basis, or shared regression coefficient is not evidence of relational unity.
+- Evaluate genuine transfer with shared generators frozen. Report calibration observations separately. Test competing models and record rejected sharing hypotheses.
+- A failed or underdetermined candidate must remain labeled as such. Do not promote it to the validated base field. If a failed prediction cannot be resolved without inventing a constraint or consuming the remaining test evidence, stop and report the blocker.
 
 ## Backtest
 
