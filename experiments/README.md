@@ -7,7 +7,7 @@ Python 3.10+ and NumPy are required.
     python -m pip install numpy
     python experiments/quantum_lenses.py
 
-The deterministic local run produced 348 passing assertions, zero failures, with absolute tolerance 1e-10 and zero relative tolerance. No random sampling or fitting is used.
+The script defines 348 assertions with absolute tolerance 1e-10 and zero relative tolerance. Run it to verify the results. No random sampling or fitting is used.
 
 ## Model
 
@@ -39,4 +39,4 @@ These are ideal theoretical benchmarks of experimentally studied phenomena, not 
 
 ## Interpretation and limitations
 
-The common lens interface reproduces the ideal quantum predictions without changing its source during readout. This is a consistency demonstration using standard quantum mechanics, not a derivation of Hilbert spaces, the Born rule, tensor products, unitary dynamics, or measurement instruments from CET. The Zeno benchmark assumes conditional projection and is not a full history-space construction. Each preparation has its own fixed density operator; a single universal field encompassing all preparations has not been constructed. No experimental raw data, noise model, uncertainty analysis, or independent empirical discrimination is included. A classical joint assignment to all contextual outcomes is excluded by the Bell and Peres-Mermin results under their respective assumptions.
+The common lens interface reproduces the ideal quantum predictions without changing its source during readout. This is a consistency demonstration using standard quantum mechanics, not a derivation of Hilbert spaces, the Born rule, tensor products, unitary dynamics, or measurement instruments from CET. The Zeno benchmark assumes conditional projection and is not a full history-space construction. Each preparation has its own fixed density operator; a single universal field encompassing all preparations has not been constructed. These ideal benchmarks contain no experimental raw data, noise model, uncertainty analysis, or independent empirical discrimination. The separate Bell pilots are exploratory quantum-model fits; their data provenance and numerical results require independent verification. They do not establish CET's underlying ontology. A classical joint assignment to all contextual outcomes is excluded by the Bell and Peres-Mermin results under their respective assumptions.
