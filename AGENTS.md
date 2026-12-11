@@ -2,4 +2,30 @@
 
 Learn the field. Move the lens. Predict the observation.
 
-For every empirical backtest, reconstruct a fixed Hilbert-space field from empirical training observations and their conditions. Map conditions to categorical lens parameters. Freeze the learned field and observation mapping before evaluating held-out data. Predict through lens operations. Do not initialize fields with target phenomena or import quantum mechanics as the predictive mechanism. Use QM only as an independent benchmark. Document data provenance, splits, identifiability, assumptions, code, actual execution results, failures, and uncertainty. If training observations cannot identify held-out sections, report the limitation rather than inventing structure. Never claim execution without executing code. Time is an unprivileged lens parameter.
+## Construct the base field
+
+- Maintain one versioned relational field reconstructed jointly from all compatible empirical training datasets. Preserve prior observations and provenance when incorporating new data.
+- Use Hilbert-space geometry, categorical morphisms and parametric lenses as architectural constraints. Time is an unprivileged parameter; do not assume a preferred physical dimension, basis or factorization.
+- Learn the field itself, including its intrinsic relational functions, from observations. Do not fix an arbitrary latent field and transfer all learned structure into observation maps.
+- Map calibrated experimental conditions to section descriptors. Lens setters select sections without modifying the field. Learn unknown observation maps only where the data constrain them.
+- Infer admissible relationships from measured overlaps, calibration, symmetries, repeated observations and independently justified composition paths. Enforce composition and compatibility where warranted; do not assume arbitrary sections determine one another.
+- Use a constraint solver to reconstruct feasible fields from measured values, uncertainties and justified constraints. For example, nested event counts obey containment when acquisition windows and event definitions agree.
+- Investigate Gram structure, operator spectra, invariant subspaces and reusable morphisms to discover intrinsic relational functions. Do not equate representational rank with physical dimension.
+- Favor explanatory compression and cross-experiment reuse over lookup tables or independent regressions. Treat kernels, bases, rank penalties and coordinate alignment as modeling priors, not deductions from CET.
+- Audit identifiability, including joint field/lens ambiguity. Report equivalence classes or prediction bounds when observations underdetermine the field.
+
+## Backtest
+
+- Split empirical data before reconstruction, withholding entire configurations or experiments where possible. Fit preprocessing, field, lens maps and hyperparameters using training and validation data only.
+- Freeze the reconstructed field and observation mapping before evaluating held-out observations. Predict through lens operations.
+- Never initialize the field with the target phenomenon or import quantum mechanics as the predictive mechanism. Use QM only as an independent benchmark.
+- Compare against independent regression, simple baselines and shared-structure ablations. Distinguish interpolation, cross-configuration generalization and cross-phenomenon transfer.
+- Preserve failures. Use residuals to propose missing constraints, then test revisions on fresh held-out data.
+- If observations cannot identify a prediction, report the limitation rather than inventing structure.
+
+## Reproduction and mathematical review
+
+- Save the learned field, reconstruction code, dataset hashes, calibration, splits, assumptions, metrics, uncertainty and actual execution results.
+- Never claim execution without executing code. Keep the repository synchronized with reproducible artifacts where feasible.
+- Use empirical findings to refine the mathematical framework. Distinguish proved consequences, empirically supported constraints and conjectures.
+- While important issues remain, review and fix without weakening the foundational Hilbert-space, categorical lens and invariant-field architecture.
