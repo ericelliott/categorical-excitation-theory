@@ -173,6 +173,33 @@ The singlet density matrix is $(I\otimes I-\sum_i\sigma_i\otimes\sigma_i)/4$. In
 \end{proof}
 These results assume the standard quantum formalism. A fixed global field cannot be identified with a joint classical assignment to all measurement outcomes under Bell's assumptions. A viable CET must specify admissible contextual readouts and justify the probability assumptions stated above.
 
+\section{Empirical relational reconstruction}
+Let $\mathcal H$ be a Hilbert space of candidate relational fields, and let calibrated observation maps $L_i:\mathcal H\to V_i$ describe admissible sections. Empirical reconstruction seeks the feasible set
+\[
+\mathcal F_D=\{\phi:\|L_i\phi-y_i\|\leq\epsilon_i,\ \phi\in C\},
+\]
+where $C$ encodes independently justified compatibility constraints. The field remains fixed during observation. Reconstruction selects a representation of the feasible set using training data alone.
+\begin{proposition}[Linear reconstruction and prediction]
+For bounded linear scalar readouts $L_i\phi=\langle a_i,\phi\rangle$ in a real Hilbert space, let $M=\operatorname{span}\{a_i\}$ for finitely many training observations. If exact observations are consistent, the unique minimum-norm solution belongs to $M$. A held-out linear readout is determined by the training observations alone iff its representing vector belongs to $M$.
+\end{proposition}
+\begin{proof}
+Orthogonally decompose any solution into its components in $M$ and $M^\perp$. The latter contributes nothing to training readouts and increases squared norm unless zero. Any two solutions differ by an element of $M^\perp$. A held-out vector outside $M$ has a nonzero orthogonal residual, which can be added to a solution to change the held-out readout without changing training observations.
+\end{proof}
+\begin{proposition}[Compatibility of nested counts]
+For finite event sets $A\subseteq B$ measured over a common acquisition window, their counting measures satisfy $0\leq n(A)\leq n(B)$.
+\end{proposition}
+\begin{proof}
+The disjoint decomposition $B=A\sqcup(B\setminus A)$ and nonnegative additivity give the result.
+\end{proof}
+For jointly recorded coincidence events this constrains observation maps through inclusion morphisms. Composition along such inclusions preserves the inequalities. This does not require a global assignment of outcomes across incompatible contexts.
+\begin{proposition}[Prediction uncertainty under a norm bound]
+Under the preceding linear reconstruction hypotheses, let $\phi_0$ be the minimum-norm solution and impose $\|\phi\|\leq R$, where $R\geq\|\phi_0\|$. For a held-out vector $b$, the attainable readout interval has center $\langle b,\phi_0\rangle$ and radius $\|P_{M^\perp}b\|\sqrt{R^2-\|\phi_0\|^2}$.
+\end{proposition}
+\begin{proof}
+Write $\phi=\phi_0+z$ with $z\in M^\perp$. Orthogonality bounds $\|z\|$ by the stated square root. Cauchy--Schwarz gives the endpoints, attained by choosing $z$ parallel or antiparallel to the residual when nonzero.
+\end{proof}
+The norm bound is an additional assumption. For nonlinear or jointly learned observation maps, identifiability requires separate analysis. Rank constraints and polynomial coordinate charts are candidate empirical reconstruction priors, not fundamental physical laws. A low-rank fit is evidence of compression only relative to the chosen charts and validation protocol.
+
 \section{Research program}
 \begin{conjecture}
 Physical matter, interactions and causal geometry arise from excitation invariants within one timeless relational field, observed through admissible parametric categorical lenses.
