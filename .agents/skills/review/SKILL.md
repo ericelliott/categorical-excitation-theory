@@ -23,3 +23,5 @@ Rank issues by severity, evidence, root cause, minimal fix and regression risk.
 - An unidentifiable model, unverified cross-experiment transfer, or failed empirical gate is an explicitly blocked candidate, not a completed CET base field.
 
 Return issues, check results, evidence, and status (candidate, blocked, or qualified). Previously inspected results are development evidence only.
+
+- Audit naturality equations, diagram typing, anchors, gauge freedoms, rank and residuals. Verify that independent empirical paths, not imposed identities or telescoping ratios, support composition. Reject shared transformations that degrade held-out predictions; do not treat a least-squares solution of inconsistent equations as exact naturality.
