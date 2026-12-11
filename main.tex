@@ -200,6 +200,30 @@ Write $\phi=\phi_0+z$ with $z\in M^\perp$. Orthogonality bounds $\|z\|$ by the s
 \end{proof}
 The norm bound is an additional assumption. For nonlinear or jointly learned observation maps, identifiability requires separate analysis. Rank constraints and polynomial coordinate charts are candidate empirical reconstruction priors, not fundamental physical laws. A low-rank fit is evidence of compression only relative to the chosen charts and validation protocol.
 
+
+\subsection{Constraint-first reconstruction}
+Distinguish the relational domain, the Hilbert representation of relational functions, and the space of candidate reconstructions. A representation does not determine the physical domain. Infer admissible algebraic relations and positive functionals from independently calibrated observations before selecting a computational representation. Unknown relations remain unknown.
+\begin{proposition}[Partial positive-functional reconstruction]
+Let $\mathcal A$ be a unital $C^*$-algebra of justified relational operations, and let $\Omega_D$ be the set of states satisfying empirical linear constraints on expectations. For each $\omega\in\Omega_D$ there is a cyclic Hilbert-space realization, unique up to unitary equivalence for that $\omega$. The admissible expectations of a bounded self-adjoint observable $B$ form a bounded interval (possibly empty).
+\end{proposition}
+\begin{proof}
+For a state $\omega$, the positive form $\langle A,B\rangle=\omega(A^*B)$ defines a Hilbert space by quotienting its null space and completing. Left multiplication defines the bounded representation, since $\omega(B^*A^*AB)\leq\|A\|^2\omega(B^*B)$. The class of identity is cyclic. Two cyclic realizations of the same functional agree on inner products of the dense cyclic spans and hence extend to unitarily equivalent representations. The feasible state set is convex, so its image under the linear expectation of $B$ is an interval bounded by $\|B\|$ in absolute value.
+\end{proof}
+The algebra, positivity and empirical constraints are premises, not inferred from arbitrary detector counts. Distinct feasible states need not have equivalent realizations. A point prediction is identified only when the interval is a singleton. Incompatible observation contexts need not admit a common classical event algebra.
+\begin{proposition}[Sharp conditional coincidence bounds]
+For two event sets of counts $a,b$ in a common finite event universe of size $N$, their intersection count $c$ satisfies $\max(0,a+b-N)\leq c\leq\min(a,b)$. If the universe size is unspecified, only $0\leq c\leq\min(a,b)$ follows from these two counts alone.
+\end{proposition}
+\begin{proof}
+The four disjoint atom counts are $c,a-c,b-c,N-a-b+c$. Their nonnegativity gives the bounds, and every integer in the interval yields nonnegative integer atom counts realizing the marginals. Without a specified universe size, choose $N=a+b-c$.
+\end{proof}
+\begin{proposition}[Stationary additive exposure]
+If the expected count $\mu(t)$ in an acquisition interval of length $t\geq0$ is finite, nonnegative, independent of the interval origin and additive under disjoint adjacent acquisitions, then $\mu(t)=rt$ for some $r\geq0$.
+\end{proposition}
+\begin{proof}
+Additivity implies rational homogeneity and nonnegativity implies monotonicity. Rational approximation gives $\mu(t)=t\mu(1)$ for all nonnegative real $t$.
+\end{proof}
+Stationarity is a testable apparatus-specific hypothesis, not a consequence of timelessness. These constraints yield partial reconstructions without selecting an arbitrary spectral basis, kernel or rank. They do not establish an intertwiner between distinct apparatus algebras, nor derive fourfold correlations from marginal counts.
+
 \section{Research program}
 \begin{conjecture}
 Physical matter, interactions and causal geometry arise from excitation invariants within one timeless relational field, observed through admissible parametric categorical lenses.
