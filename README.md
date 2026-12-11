@@ -1,6 +1,6 @@
 # Categorical Excitation Theory (CET)
 
-All physical phenomena are hypothesized to be excitations of a single, timeless, potentially infinite-dimensional relational field. Matter, forces, and spacetime emerge from interference and dimensional cross-talk.
+All physical phenomena are hypothesized to be excitations of a single, timeless, potentially infinite-dimensional relational field. Matter, forces, and spacetime are hypothesized to emerge from its intrinsic relational structure.
 
 ## The parametric categorical lens
 
@@ -12,7 +12,7 @@ The torus illustrates how different sections of a connected object can appear co
 
 - Formalize composable observation lenses and their compatibility.
 - Recover apparent dynamics from variation across lens parameters.
-- Infer hidden relational structure through invariants, interference and cross-talk.
+- Infer relational structure through invariants across observational contexts.
 - Investigate emergent geometry, causal structure, matter and forces.
 - Recover established quantum and relativistic results and identify discriminating tests.
 
