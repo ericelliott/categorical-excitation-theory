@@ -1,3 +1,9 @@
+# Mandatory reconstruction requirement
+
+Relational invariants are the primary objects of reconstruction. Learn intrinsic relational functions from empirical constraints within CET's Hilbert-space and categorical architecture. Predictions must be derived by composing admissible morphisms and selecting sections of the reconstructed invariant field. A generic interpolator, lookup table, or collection of independent regressions is not a CET realization, even if it predicts accurately.
+
+Use the [fix skill](.agents/skills/fix/SKILL.md) for all mathematical, reconstruction, and empirical prediction work. Invoke /review to identify violations and incorrect predictions, /revise to resolve them, and /fix to iterate both until important actionable issues are resolved or explicitly blocked. Run /fix before declaring a reconstruction or backtest complete. Preserve failures and use fresh held-out data for confirmation.
+
 # Empirical methodology
 
 Learn the field. Move the lens. Predict the observation.
