@@ -246,6 +246,40 @@ Subtract the complementary measure from the assumed additive marginal. Apply the
 \end{proof}
 Complementary exhaustiveness, common bin calibration, and invariant marginals are empirical premises. They do not require a joint assignment to incompatible measurement contexts. Disagreement of the two completions or negative predicted mass diagnoses failure of the premises, calibration, or noise model, not permission to clip the result into apparent agreement.
 
+
+\subsection{Predictive content of compositional relations}
+The invariant field and its parameter lens specify an ontology and observational architecture. Predictive content resides in independently constrained relations between sections.
+\begin{proposition}[Unrestricted readout nonidentifiability]
+For any finite set of distinct context descriptors with assigned scalar observations, there is a finite-dimensional Hilbert field and linear context readouts realizing all assignments, together with arbitrary scalar assignments at any additional finite set of distinct contexts. The parameter lens laws hold for every such assignment.
+\end{proposition}
+\begin{proof}
+For the combined set of $n$ contexts, take $\mathcal H=\mathbb R^n$, the field vector equal to the assigned values, and the readout at context $i$ equal to its $i$th coordinate functional. The parameter lens on $\mathcal H\times\Theta$ leaves that vector unchanged. The additional coordinates can take arbitrary values without changing any training observation.
+\end{proof}
+Thus neither finite or infinite Hilbert representability nor lawful lenses alone exclude memorization. Additional relations must constrain the unobserved context before its value is measured.
+
+\begin{proposition}[Canonical compositional realization]
+Let $\mathcal C$ be a small category of justified observation operations, with source $s$ and readout object $t$. Let $h:\mathcal C(s,t)\to\mathbb R$ assign scalar observations to complete paths. For each object $a$, define a residual function
+\[
+v_p(q)=h(q\circ p),\qquad p:s\to a,\quad q:a\to t,
+\]
+and let $V_a$ be the real linear span of these residual functions. Every morphism $f:a\to b$ induces a well-defined linear map $T_f:V_a\to V_b$ by $v_p\mapsto v_{f\circ p}$. These maps form a functor, with $h(p)=v_p(1_t)$ for $p:s\to t$. For finite-dimensional $V_a$, its dimension is the rank of the corresponding prefix--suffix observation matrix and is minimal among linear realizations at $a$.
+\end{proposition}
+\begin{proof}
+If $\sum_p c_p v_p=0$, then for every $q:b\to t$ we have $\sum_p c_p h(q\circ f\circ p)=0$ by evaluating the original relation at $q\circ f$. Thus the linear map respects all dependencies. Associativity and identities yield functoriality. Evaluation at the identity of $t$ recovers the readout. The residuals are the rows of the prefix--suffix matrix. In any linear realization with source vector and scalar terminal readout, this matrix factors through the state space at $a$, so its rank bounds that dimension below. The constructed space attains the bound.
+\end{proof}
+This construction learns relational states as equivalence classes of observational consequences across compositional contexts. It neither assumes a preferred basis nor a finite rank. For finite rank a Hilbert inner product can be chosen; an intrinsic metric or an infinite-dimensional Hilbert completion requires additional positivity and boundedness constraints. Finite noisy measurements determine only a partial prefix--suffix matrix. Rank and extensions to unmeasured paths must be constrained independently; arbitrary completion is not a prediction. The construction does not imply that experimentally distinct settings compose as a group, commute, or act linearly on physical configurations.
+
+\begin{proposition}[Linear naturality identifiability]
+For fixed finite-dimensional linear functors $F,G$, naturality equations $\eta_b F(f)=G(f)\eta_a$ and linear calibration anchors define an affine system in the components of $\eta$. If consistent, a linear functional of the components is determined exactly if it annihilates the homogeneous solution space.
+\end{proposition}
+\begin{proof}
+Vectorization produces a linear system $Mx=y$. When consistent its solutions are $x_0+\ker M$. A linear functional is constant on that set precisely when it vanishes on $\ker M$.
+\end{proof}
+The zero transformation satisfies homogeneous naturality without describing a calibrated physical correspondence. Anchors, admissible map types and independently observed diagrams therefore matter. Approximate agreement must be assessed with an independently justified measurement uncertainty model. An inconsistent system cannot be turned into an exact natural transformation by least squares.
+
+\paragraph{Empirical development audit.}
+Across three optical archives, stationary exposure scaling transfers to longer exposures within one apparatus, but count containment gives no useful point prediction for fourfold coincidences. Detector relabeling with a common fitted diagonal calibration worsens cross-preparation predictions. For complementary time-of-flight sections, training-only separable throughput calibration improves one aggregate prediction path and reduces inter-path disagreement, but some predicted counts remain negative. A finite linear shift representation learned from a training rectangle of fourfold counts fails to beat a constant baseline on an unseen row--column block. These tests reject promotion of the present partial reconstruction to a unified field. No independently calibrated morphism connecting the three apparatus domains has been identified. The archives have already informed development and cannot supply fresh confirmation.
+
 \section{Research program}
 \begin{conjecture}
 Physical matter, interactions and causal geometry arise from excitation invariants within one timeless relational field, observed through admissible parametric categorical lenses.
