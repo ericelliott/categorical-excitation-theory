@@ -10,6 +10,8 @@ Trace every prediction: empirical constraints -> intrinsic relational invariant 
 Rank issues by severity, evidence, root cause, minimal fix and regression risk.
 
 ## Qualification gates
+- Audit every basis, generator, metric, dimension, rank, readout, symmetry, search interval and hyperparameter against the AGENTS.md assumption gate. Reject unsupported structure in canonical field construction; no optimization may substitute for an absent physical constraint.
+- Test identifiability before fitting. Where the model is underdetermined, construct competing feasible completions or prediction bounds. Distinguish a partial empirical algebra from a unified physical field.
 - Prove or explicitly label the additional physical constraints that give the model predictive power. Lens laws and Hilbert-space membership alone do not constrain observations.
 - Reconstruct invariants up to justified equivalence. Test changes of coordinates, competing geometries, admissible generator relations and identifiability.
 - Require a measurable shared invariant and a calibrated cross-experiment mapping. A direct sum, shared code, common basis, or normalized inputs does not establish physical unity.
