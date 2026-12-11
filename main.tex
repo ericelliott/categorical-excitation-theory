@@ -9,7 +9,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-We propose that all physical phenomena are excitations of a single, timeless, potentially infinite-dimensional relational field. Matter, forces, and spacetime emerge from interference and dimensional cross-talk. Parametric categorical lenses select potentially high-dimensional sections of this fixed reality, with time an unprivileged dimension. We formalize compositional observation, reconstruction and apparent dynamics, and prove conditional results connecting hidden degrees of freedom to effective interactions, configuration-dependent response, spectral dimensionality and Lorentzian signatures. Quantum nonseparability illustrates how restricted observations can obscure relational unity. The framework aims to recover physical laws from minimal relational principles; the results establish mathematical mechanisms rather than a completed unification.
+We propose that all physical phenomena are excitations of a single, timeless, potentially infinite-dimensional relational field. Matter, forces, and spacetime are hypothesized to emerge from its intrinsic relational structure. Parametric categorical lenses select potentially high-dimensional sections of this fixed reality, with time an unprivileged dimension. We formalize compositional observation, reconstruction and apparent dynamics, and prove conditional results concerning observational equivalence, probability, identifiability and effective dimensionality. Quantum nonseparability illustrates how restricted observations can obscure relational unity. The framework aims to recover physical laws from minimal relational principles; the results establish mathematical mechanisms rather than a completed unification.
 \end{abstract}
 \section{Introduction}
 The central hypothesis is that the universe is one fixed relational structure. Its dimensions need not be spatial, finite in number, or assigned physical properties in advance. Excitation patterns and their interactions are intrinsic relations, while observable phenomena are sections selected by an observational lens. Time does not elapse at the fundamental level.
@@ -54,7 +54,7 @@ Physical observations need not satisfy this axiom; in particular, contextual out
 \section{Operational completion and empirical identifiability}
 The parameter lens and physical readout are distinct structures. The product lens alone constrains no probability distribution. We therefore specify a testable quantum realization without identifying it with the full ontology.
 
-Let $\mathcal H$ be a complex Hilbert space, not necessarily finite-dimensional. Use a category of unital operator algebras with unital completely positive maps in the Heisenberg direction for operational composition. A fixed state $\omega$ is a positive normalized linear functional on a global algebra $\mathcal A$. For normal states on $B(\mathcal H)$ it has the form $\omega(A)=\operatorname{tr}(\rho A)$ with positive trace-class $\rho$ of trace one. Neither a preferred basis nor a tensor factorization is assumed globally. A change of representation transports both state and effects; it does not identify all physically different configurations. Infinite-dimensional Hilbert spaces are not assumed dagger compact.
+Let $\mathcal H$ be a complex Hilbert space, not necessarily finite-dimensional. Use a category of unital $C^*$-algebras with unital completely positive maps in the Heisenberg direction for operational composition. A fixed state $\omega$ is a positive normalized linear functional on a global algebra $\mathcal A$. For normal states on $B(\mathcal H)$ it has the form $\omega(A)=\operatorname{tr}(\rho A)$ with positive trace-class $\rho$ of trace one. Neither a preferred basis nor a tensor factorization is assumed globally. A change of representation transports both state and effects; it does not identify all physically different configurations. Infinite-dimensional Hilbert spaces are not assumed dagger compact.
 
 A context $\theta$ specifies an admissible embedding or channel $j_\theta:\mathcal A_\theta\to\mathcal A$ and a finite measurement $(E_i)$ of positive effects summing to identity. Its readout is
 \[
@@ -117,50 +117,9 @@ If a group acts on $F$ and $\Theta$ and $R(k\phi,k\theta)=R(\phi,\theta)$ for al
 \begin{proof}
 The readout is constant on each orbit, so its value defines a unique function on the quotient.
 \end{proof}
-Axis neutrality is a hypothesis about fundamental laws; particular configurations may break symmetry. A physically distinguished time direction must be derived rather than inserted.
-
-\section{Dimensional cross-talk}
-\begin{proposition}[Hidden coupling]
-For real symmetric $A,D$ with $D$ positive definite, let
-\[
-S(x,y)=\tfrac12x^TAx+x^TBy+\tfrac12y^TDy.
-\]
-Minimizing over $y$ yields $S_{\rm eff}(x)=\tfrac12x^T(A-BD^{-1}B^T)x$.
-\end{proposition}
-\begin{proof}
-Complete the square:
-\[
-S=\tfrac12(y+D^{-1}B^Tx)^TD(y+D^{-1}B^Tx)
-+\tfrac12x^T(A-BD^{-1}B^T)x.
-\]
-The first term has unique minimum zero.
-\end{proof}
-For $A=3I_2$, $B=(1,1)^T$, $D=1$, the reduced matrix is $\left(\begin{smallmatrix}2&-1\\-1&2\end{smallmatrix}\right)$ with eigenvalues $1,3$. Independent visible coordinates acquire stable coupling.
-\begin{proposition}[Stability]
-The full block Hessian is positive definite iff $D$ and its Schur complement are positive definite, assuming $D>0$.
-\end{proposition}
-\begin{proof}
-The completed square is a sum of positive quadratic forms under an invertible triangular coordinate change. Necessity follows by restricting to $x=0$ and to $y=-D^{-1}B^Tx$.
-\end{proof}
-\begin{proposition}[Nonlinear response]
-For a smooth functional $S(x,y)$ with $S_y=0$ and invertible $S_{yy}$ at a point, the locally stationary branch $y(x)$ has reduced Hessian
-\[
-D^2S_{\rm eff}=S_{xx}-S_{xy}S_{yy}^{-1}S_{yx}.
-\]
-\end{proposition}
-\begin{proof}
-The implicit function theorem gives $Dy=-S_{yy}^{-1}S_{yx}$. Since $S_y=0$ along the branch, $DS_{\rm eff}=S_x$. Differentiate once more and substitute.
-\end{proof}
-A stable nonlinear example is $S=\frac12(x^2+y^2)+\frac14(x+y)^4$. Its Hessian is $I+3(x+y)^2\mathbf 1\mathbf 1^T>0$. The reduced Hessian is $(1+6z^2)/(1+3z^2)$, where $z=x+y(x)$, and varies with configuration. A response Hessian is not automatically a spacetime metric.
+Axis neutrality is a hypothesis about fundamental laws; particular configurations may break symmetry. A physically distinguished time direction must be derived rather than inserted. Hilbert-space dimension counts independent amplitude directions; it is not identified with the dimension of a physical section. A section requires an independently specified relational domain and restriction map.
 
 \section{Spectral excitations and effective dimension}
-\begin{proposition}[Mode coupling]
-For a real orthonormal eigenbasis $e_i$ of a self-adjoint operator on a function space with discrete spectrum $\lambda_i$, a finite expansion $\phi=\sum_i a_i e_i$ diagonalizes the quadratic energy. A cubic interaction $\int\phi^3$ has coefficients $C_{ijk}=\int e_i e_j e_k$, whenever the integrals exist.
-\end{proposition}
-\begin{proof}
-Orthonormality gives $\langle\phi,L\phi\rangle=\sum_i\lambda_i a_i^2$. Expanding the cube and integrating the finite sum gives $\sum_{ijk}C_{ijk}a_i a_j a_k$.
-\end{proof}
-Discrete modes and overlap couplings provide mechanisms for excitation labels and interactions. They do not alone establish quantum energy quantization or identify physical particle species.
 \begin{proposition}[Spectral dimension of a lattice]
 For the nearest-neighbor Laplacian on $\mathbb Z^d$, the return heat kernel satisfies $K(t)\sim(4\pi t)^{-d/2}$ as $t\to\infty$.
 \end{proposition}
@@ -212,12 +171,14 @@ For the spin singlet, $P(s,t|a,b)=(1-st\,a\cdot b)/4$. Suitable settings attain 
 \begin{proof}
 The singlet density matrix is $(I\otimes I-\sum_i\sigma_i\otimes\sigma_i)/4$. Insert the projectors $(I+s\,a\cdot\sigma)/2$ and $(I+t\,b\cdot\sigma)/2$ and use Pauli trace orthogonality. This gives the probability and correlation $E=-a\cdot b$. Choose orthogonal $a,a'$ and $b=(a+a')/\sqrt2$, $b'=(a-a')/\sqrt2$. The CHSH expression has magnitude $2\sqrt2$. For deterministic signs $A,A',B,B'$, $A(B+B')+A'(B-B')$ is always $\pm2$; averaging preserves the bound.
 \end{proof}
-These results assume the standard quantum formalism. A fixed global field cannot be identified with a joint classical assignment to all measurement outcomes under Bell's assumptions. A viable CET must specify contextual readouts and recover the Born rule rather than simply assume it.
+These results assume the standard quantum formalism. A fixed global field cannot be identified with a joint classical assignment to all measurement outcomes under Bell's assumptions. A viable CET must specify admissible contextual readouts and justify the probability assumptions stated above.
 
 \section{Research program}
 \begin{conjecture}
-Physical matter, interactions and causal geometry arise from excitation invariants and cross-talk within one timeless relational field, observed through admissible parametric categorical lenses.
+Physical matter, interactions and causal geometry arise from excitation invariants within one timeless relational field, observed through admissible parametric categorical lenses.
 \end{conjecture}
+A valid empirical realization must specify a fixed source, a map from experimental conditions to admissible section descriptors, composable restriction maps, and a readout. These must be fixed independently of held-out outcomes. Standard quantum predictions serve as a separate benchmark; reproducing them by importing their state and measurement structure establishes consistency only.
+
 The remaining tasks are to specify the fundamental field category and global constraint, justify the operational effect and refinement assumptions, derive the admissible observation family and quantization, explain effective dimensionality and Lorentz symmetry, and derive particle properties, conservation laws and gravitational dynamics. Known physical results are benchmarks for explanatory compression. Distinguishing empirical predictions are required to discriminate between empirically inequivalent models.
 
 \begin{thebibliography}{9}
