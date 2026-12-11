@@ -1,0 +1,23 @@
+---
+name: review
+description: Audit CET field reconstruction, theory-derived predictions, and empirical evidence.
+---
+
+# /review
+
+Trace every prediction: empirical constraints -> intrinsic relational invariant -> admissible morphism -> parameterized section of frozen field -> observation. Record the equation, source, assumption class and executable check for each arrow.
+
+Rank issues by severity, evidence, root cause, minimal fix and regression risk.
+
+## Qualification gates
+- Prove or explicitly label the additional physical constraints that give the model predictive power. Lens laws and Hilbert-space membership alone do not constrain observations.
+- Reconstruct invariants up to justified equivalence. Test changes of coordinates, competing geometries, admissible generator relations and identifiability.
+- Require a measurable shared invariant and a calibrated cross-experiment mapping. A direct sum, shared code, common basis, or normalized inputs does not establish physical unity.
+- Test transfer by freezing the shared functions and withholding entire configurations or experiments; report local calibration separately. Compare with independent models, interpolation and ablations.
+- Verify physical measurement semantics, units, acquisition order, count relations, noise and calibration. Never invent missing coordinates or match unrelated axes.
+- Quantify both field and lens complexity. No target leakage, importing QM, or choosing test winners retrospectively.
+- Verify lens laws, actual composition constraints, immutable fields, serialization and reproducibility. A composition identity by construction is a software check, not empirical evidence.
+- Review incorrect predictions as potential mathematical, empirical or implementation failures. Preserve them.
+- An unidentifiable model, unverified cross-experiment transfer, or failed empirical gate is an explicitly blocked candidate, not a completed CET base field.
+
+Return issues, check results, evidence, and status (candidate, blocked, or qualified). Previously inspected results are development evidence only.
