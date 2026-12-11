@@ -10,3 +10,5 @@ Apply the highest-priority justified fixes from /review. Derive constraints from
 Preserve the last field and all failures. Keep incompatible experimental coordinate charts distinct until an empirical intertwiner is identified. Use feasible sets and uncertainty bounds for unresolved ambiguity. Reconstruct field invariants using training data, freeze state and lens maps, execute reproducible checks and backtests, and compare against independent models. New hypotheses arising from inspected test results require fresh confirmation. Commit mathematical changes, code, result records and field artifacts where possible.
 
 Report remaining blockers and do not promote an unqualified candidate to the base field.
+
+Apply the assumption gate before optimization. Remove unsupported structure from the canonical reconstruction. Preserve independently labeled hypothesis tests. If admissible completions disagree on a prediction, record the competing completions or bounds rather than choosing a convenient fit.
