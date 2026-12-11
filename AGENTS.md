@@ -51,3 +51,10 @@ Learn the field. Move the lens. Predict the observation.
 - Never claim execution without executing code. Keep the repository synchronized with reproducible artifacts where feasible.
 - Use empirical findings to refine the mathematical framework. Distinguish proved consequences, empirically supported constraints and conjectures.
 - While important issues remain, review and fix without weakening the foundational Hilbert-space, categorical lens and invariant-field architecture.
+
+## Naturality and diagram constraints
+
+- Model observational charts as functors only when their objects, morphisms and composition relations have independent justification. For candidate natural transformations, solve the simultaneous naturality constraints eta_B F(f) = G(f) eta_A across the observed diagram.
+- For known linear maps, use the nullspace or feasible set of the stacked naturality equations, including justified anchors. Report gauge freedom, rank, residuals and nonidentifiability. Do not force invertibility, unitarity or exact commutativity without evidence.
+- Distinguish independent path agreement from identities imposed by the model or algebraically telescoping measurements. Test redundant paths on independent observations; preserve path dependence as evidence of missing structure, calibration errors or genuine non-equivalence. Do not average incompatible paths into a claimed prediction.
+- Use uncertainty-supported approximate constraints when warranted. Compare constrained and unconstrained hypotheses using held-out diagrams, not merely fitting residuals. Learn the smallest justified relational structure that transfers; reject unsuccessful sharing constraints.
