@@ -1,6 +1,6 @@
 # CET: one field, simple composable rules
 
-Proposed repository revisions. Apply the following additions to the named files.
+Historical v10 methodology revision, now incorporated in the repository. The active synthesis extension is [generative field reconstruction](generative_field_methodology.md); v10's results are preserved as development evidence.
 
 ## AGENTS.md
 

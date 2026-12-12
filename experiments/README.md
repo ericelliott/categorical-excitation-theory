@@ -1,4 +1,8 @@
-# Empirical reconstruction (v10)
+# Generative field reconstruction
+
+The proposed [generative synthesis and lazy evaluation methodology](generative_field_methodology.md) extends the single-field architecture: synthesize one program from empirical relational constraints, construct its justified Hilbert realization, and evaluate demanded sections through frozen lenses. It is not implemented in v10. Monadic composition, recurrence, and wavelet-like refinement are candidate mechanisms to be tested, not established physical laws.
+
+## Current empirical reconstruction (v10)
 
 The current candidate is [one partial relational constraint presentation](base_field_v10_partial.json). The reconstruction and prediction interface is [cet_one_field.py](cet_one_field.py). See [development results](cet_one_field_results.json) and [methodology revision](cet_methodology_revision.md). It is not an identified global physical field.
 

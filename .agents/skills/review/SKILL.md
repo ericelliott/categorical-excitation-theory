@@ -29,3 +29,10 @@ Return issues, check results, evidence, and status (candidate, blocked, or quali
 ## Single-field reconstruction requirement
 
 Add a mandatory architecture audit: verify that all available observations enter shared constraint discovery or have explicit exclusion reasons; trace each prediction through the imported field's generators, relations, Hilbert construction and lens. Verify the artifact hash before and after each test. Audit the complexity of every additional rule, calibration and readout. Compare against the simplest adequate bound and independent physical/statistical baselines. Reject experiment-specific fitting and disguised lookup tables. Distinguish conditional bounds, out-of-band predictions, and fresh confirmation.
+
+## Generative synthesis audit
+
+- Trace observed constraints to typed primitives and equations, semantic denotation, Hilbert realization and lens demand. Distinguish discovered relationships from candidate monad, recurrence, and multiresolution assumptions. Check that complexity, including seeds, semantics and readouts, is counted.
+- Audit monad composition and algebra of alternatives; do not treat monad laws as physical evidence or signed weights as a measurement law. Check recurrence uniqueness or report competing fixed points.
+- Verify lazy evaluation against compatible direct and refined readouts, different demand orders, cold and warm caches, and certified convergence or error bounds. A refinement index is not a fundamental clock. No target leakage through cached values, conditioning or readout calibration.
+- Test shared generators on held-out compositions, resolutions, experiments and contextual joint observations. Compare with simpler ablations and record empirical limits. Do not qualify a compact program without independent predictive support.

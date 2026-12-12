@@ -18,6 +18,17 @@ Learn the field. Move the lens. Predict the observation.
 - Distinguish predictions conditional on other target-setting measurements from genuinely unobserved configurations. Record all conditioning inputs. A software composition identity is not empirical confirmation.
 - Compare against the simplest sufficient rule. A constraint solver earns no new predictive credit when a simpler inequality implies the same bound. Require nontrivial shared intrinsic structure and independently tested transfer before qualifying the reconstruction as a physical field.
 
+## Generative field synthesis and lazy evaluation
+
+- Treat the one timeless field as the denotation of a candidate compositional program, not as separate predictions or a simulation evolving in fundamental time. The versioned artifact must specify typed operations, equations, semantic realization, required boundary data, lens mappings and evaluation semantics. Freeze them together.
+- Discover the operations and equations from calibrated observations. Identity and composition are categorical structure; monadic alternatives, recurrence and wavelet-like refinement are candidate generative mechanisms. Never equate branching with imperative control flow, universal copying, classical outcome assignment or a predetermined probability/amplitude algebra.
+- Search for recurrent and multiscale relations and composition invariants across experimental domains. Use symbolic program synthesis and optionally learned proposal mechanisms; validate explicit functions and their reuse. Do not impose a recurrence, wavelet basis, dyadic scale, diffusion operator, metric or weighting semiring merely because it is convenient. Distinguish empirical hypotheses from proved constraints.
+- Solve jointly for admissible program relations and semantic realizations. Derive Hilbert geometry from justified positive forms and refine only after its metric and compatible restrictions are justified. Preserve unknown relations, unidentifiable seeds, gauge freedoms and nonunique fixed points.
+- Evaluate demanded sections lazily. For identical demands, restriction from finer admissible levels must agree with direct evaluation; approximations must carry a proved or empirically justified error bound. Record evaluation failure or nontermination without changing the field. Cache only pure results keyed by frozen program version and full demand, never observed targets or test-local fitted state.
+- Audit complexity of the entire presentation, including operations, equations, parameters, boundary conditions, apparatus and lens maps. Favor explanatory compression and independently validated predictive transfer. Report evaluation cost separately. Do not substitute generic universality or fitting for discovered physical constraints.
+- Schrödinger's cat is an analogy for unresolved contextual observation, not a derivation of measurement or a claim that observation creates reality. Require the discovered algebra to predict interference, contextual joint correlations and refinement behavior without importing QM into the generator.
+- See [generative field methodology](experiments/generative_field_methodology.md) for the synthesis and validation protocol.
+
 ## Construct the base field
 
 - Maintain one versioned relational field reconstructed jointly from all compatible empirical training datasets. Preserve prior observations and provenance when incorporating new data.

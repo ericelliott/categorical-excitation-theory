@@ -27,3 +27,7 @@ The final review must verify the assumption gate in AGENTS.md. A partial feasibl
 ## Single-field reconstruction requirement
 
 Each iteration must review the one-field architecture, assumption gate, and simplicity requirement; revise justified constraints; rebuild and freeze one candidate; run backtests importing that version; and review results. Stop at an explicitly partial reconstruction when further structure is not identifiable. Do not claim success because a test can be made to pass with additional arbitrary complexity.
+
+## Generative field loop
+
+Follow [generative field reconstruction](../../../experiments/generative_field_methodology.md). Each iteration discovers or revises empirical constraints, synthesizes a candidate shared computational algebra, solves for its semantic and Hilbert realization, freezes one presentation, evaluates demanded sections and reviews accuracy, complexity, refinement consistency and transfer. Separate implementation checks from physical evidence. Stop at a partial presentation if the data do not identify a justified next rule. Do not invent a wavelet basis, monad semantics or recurrence to rescue a test.

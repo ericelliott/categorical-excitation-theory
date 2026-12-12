@@ -18,3 +18,7 @@ When reviewing mapping functions, solve naturality constraints jointly on indepe
 ## Single-field reconstruction requirement
 
 Rebuild only through the common reconstruction pipeline. Prefer removing unsupported complexity to adding fitted functions. Discover and validate generators and relations before constructing their Hilbert representation. Preserve unresolved extensions. Move prediction logic into the shared field interface; backtests only provide lens parameters and score outcomes. Preserve failures and rerun ablations.
+
+## Generative synthesis revisions
+
+Repair the shared presentation and semantic realization, not individual backtest predictors. Use measured recurrence, alternative-path relations, scale behavior and compatible diagrams to propose or reject primitives. Prefer simpler typed compositions and supported restrictions; preserve unresolved weights, seeds, relations and metrics. Rebuild the Hilbert representation where justified. Freeze the revised program, invalidate caches from prior versions, verify direct versus lazy refinement and demand-order consistency, and score independent predictions. Keep proposed but unimplemented mechanisms clearly labeled.

@@ -1,0 +1,47 @@
+# Generative field reconstruction
+
+## Target
+
+One field: the denotation of a compact, recursively composable relational program. The reconstruction engine synthesizes that program from empirical constraints. A lens evaluates a demanded section, possibly at finite resolution. No experimental backtest creates a field or fits a local generator.
+
+The proposal extends the existing single-field architecture. The v10 artifact remains a partial constraint presentation; the generative synthesis engine has not yet been implemented or qualified.
+
+## Candidate grammar
+
+| Mechanism | Empirical motivation to investigate | Discovery target |
+| --- | --- | --- |
+| Identity and composition | Independently equivalent paths | Typed operations and their equations |
+| Monadic alternatives | Complementary outcomes and interference | Algebra of alternatives, substitution and joint composition, weights and readout |
+| Recurrence | Repeated structure in calibrated scans | Shared relational operator, invariants and justified boundary conditions |
+| Multiresolution refinement | Structure persisting across measured resolutions | Compatible restrictions and detail operators derived from relational geometry |
+| Hilbert realization | Positive Gram relations and invariant forms | Inner product, null directions, completion and bounded operations |
+
+These are candidate mechanisms, not a fixed list of physical axioms. Do not assume a common coordinate system, amplitude semiring, linear recurrence, wavelet basis, discrete lattice, time evolution or global classical event space. Local measured counts are evidence about their observation contexts. Distinguish apparatus effects from field relations.
+
+## Reconstruction loop
+
+1. Register every available observation, calibrated descriptor, uncertainty, measurement semantics, source hash and split. Preserve excluded data with reasons. Hold out entire contexts and experiments where feasible; previously inspected archives are development data.
+2. Discover independent relational constraints from overlaps, symmetries, recurrence, multiscale observations and joint/complementary counts. Record measured support, counterexamples, uncertainty and source. A fitted equation is a hypothesis until independently validated.
+3. Propose typed primitive operations and equations. Search small compositional programs through symbolic synthesis; a neural network may propose candidate functions or symmetries, but its role and complexity must be recorded. Compare competing monads, recurrence relations and refinement operators only where data distinguish them.
+4. Solve jointly for admissible programs, semantics and lens maps. Use compatible diagrams, naturality constraints and positive forms when justified. Retain all unresolved extensions rather than choosing arbitrary weights, dimensions, seeds or functions. Derive a Hilbert realization from the supported algebra and metric; infer refinement operators from that structure rather than from an imposed coordinate grid.
+5. Select and serialize a compact candidate presentation, including all generators, relations, parameters, boundary conditions, semantic choices, observation maps and provenance. If it does not identify a unique denotation, label the candidate partial and return feasible prediction sets. Score explanatory compression including the entire model and its readouts; report evaluation cost separately.
+6. Import the same frozen field in every backtest. Lens demands describe context, admissible resolution and tolerance. Generate only the required structure using pure compositional evaluation. Finer results must restrict consistently to coarser ones, and evaluation order must not affect identical demands. Return a certified approximation interval, an exact result or explicit unresolved status; never fabricate an uncomputed tail. Memoization must be versioned, pure and independent of evaluation labels.
+7. Validate held-out relational paths, joint correlations, recurrence, cross-resolution and cross-apparatus transfer, against simple baselines and independently evaluated QM. Compare the full program with simpler ablations. Conditional predictions using target-context measurements must be separately scored from wholly unseen contexts.
+8. Use /review |> /revise through /fix. Revise constraints only on development evidence, rebuild centrally, freeze the next version and obtain fresh confirmation. Stop when evidence cannot distinguish additional structure.
+
+## Qualification gates
+
+- One imported frozen program and one denotation, no hidden per-test fitting, lookup table, or target-conditioned cache.
+- Independently justified typed composition; monad equations and recurrence coherence; no assumption that all alternative paths are classical exclusive events.
+- Compatible refinement, cross-order evaluation agreement, explicit convergence or error bound, and no implicit physical clock. Orthogonal detail decomposition requires a justified nested Hilbert realization.
+- Identifiable generators and readouts, or honest feasible bounds. No arbitrary completion of unknown relations.
+- Nontrivial predictive improvement attributable to shared intrinsic structure rather than apparatus calibration. Complexity must earn its place through mathematical necessity or fresh predictive gains.
+- Physical measurement law and contextual joint probabilities require independent evidence. Lazy observation by itself supplies neither a collapse law nor an explanation of quantum correlations.
+
+## Prior art
+
+- [Handling Algebraic Effects](https://arxiv.org/abs/1312.1399): equational theories and their induced free-model monads.
+- [Diffusion Wavelets](https://doi.org/10.1016/j.acha.2006.04.004): multiresolution analysis on relational operators and non-Euclidean data.
+- [Combinators: A Centennial View](https://arxiv.org/abs/2103.12811) and [The Concept of the Ruliad](https://wolframinstitute.org/output/the-concept-of-the-ruliad): generative computation, multiway relations and observer access. CET tests its own generative conjecture without adopting the ruliad or a specific rewriting system.
+
+The manuscript formalizes compatible demand-driven readout and conditional orthogonal refinement. They are mathematical results under stated hypotheses, not evidence that the physical field has those properties.
