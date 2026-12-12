@@ -4,9 +4,19 @@ We use real measured classical and quantum optical interactions to discover the 
 
 ## Data availability
 
-The [dataset inventory](datasets.md) documents five archives, source links, fingerprints, learning roles and evaluation protocols. The nonlinear interference and Delft electron-spin archives are incoming and do not contribute to the results below.
+The [dataset inventory](datasets.md) documents five archives, source links, fingerprints, learning roles and evaluation protocols. The nonlinear fixed-position data inform v12; Delft outcomes and nonlinear position scans remain reserved.
 
-## Results
+## Current v13 reconstruction
+
+[Protocol](v13/protocol.md) · [Report and mathematical construction](v13/report.md) · [Frozen field](base_field_v13_partial.json) · [Held-out results](v13/results.json)
+
+The shared spectral measure improves held-out joint-distribution TV by 16% relative to a separable spectrum, with no target calibration. The proposed extra correlation transfer fails against conditional independence. The v12 constraints are preserved; all regression predictions use the same v13 artifact. The partial field is not a demonstrated unified intrinsic algebra.
+
+## v12 audit
+
+[Protocol](protocol.md) · [Report](review_results.md) · [Frozen field](base_field_v12_partial.json). Nonlinear subset composition rejects the fixed additive-amplitude model, but the learned correction loses to a constant baseline. The sinusoidal baseline defeats the v11 fringe model. These are retained negative results.
+
+## Historical v11 results
 
 | Test | Result |
 | --- | --- |
@@ -20,7 +30,7 @@ The contrast tests use eight initial samples per held-out scan for both models. 
 
 The [generative field methodology](generative_field_methodology.md) and [executable discovery protocol](discovery_methodology.md) describe the construction, proof conditions, splits, baselines and limitations.
 
-## Current empirical reconstruction (v11)
+## Historical empirical reconstruction (v11)
 
 Use [cet_discover.py](cet_discover.py) to build and test [the v11 partial field](base_field_v11_partial.json). See [empirical results](empirical_results.json), [synthetic seed one](synthetic_results.json), [synthetic seed two](synthetic_results_seed2.json), and [inherited regression results](regression_results.json). Reproduction commands and split definitions are in [discovery methodology](discovery_methodology.md).
 

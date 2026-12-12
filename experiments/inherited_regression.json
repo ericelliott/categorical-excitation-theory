@@ -1,0 +1,55 @@
+{
+  "status": "development; one imported frozen partial field; no QM",
+  "field_sha256": "002e843fc61004e010f48d53bec9ef8a2b2fa9536d599cd297be814d479e4a8c",
+  "exposure": [
+    {
+      "seconds": 3.0,
+      "mean_channel_relative_error": 0.01962165062340438
+    },
+    {
+      "seconds": 5.0,
+      "mean_channel_relative_error": 0.009508436763779429
+    },
+    {
+      "seconds": 10.0,
+      "mean_channel_relative_error": 0.004228669250608106
+    }
+  ],
+  "frustrated_conditional": {
+    "n": 288,
+    "coverage": 288,
+    "mean_width": 1116189.6006944445,
+    "mean_pair_only_width": 1116189.6006944445,
+    "mean_target": 173.53472222222223,
+    "singleton_predictions": 0
+  },
+  "hom_conditional": {
+    "n": 594,
+    "coverage": 594,
+    "mean_width": 6.033670033670034,
+    "mean_pair_only_width": 14892.05723905724,
+    "mean_target": 1.095959595959596,
+    "singleton_predictions": 24,
+    "mean_triple_only_width": 6.033670033670034
+  },
+  "tof_whole_block": {
+    "predicted": 4714936.452565412,
+    "observed": 4828200,
+    "relative_error": 0.023458752212954716,
+    "constant_relative_error": 0.0513225684520111
+  },
+  "checks": {
+    "lens_laws": true,
+    "frozen_hash": true,
+    "endpoint_feasibility": true,
+    "lp_agreement": true,
+    "local_gram_factorization": true
+  },
+  "limitations": [
+    "conditional coincidence tests use measured lower-order counts at target settings; not out-of-band joint predictions",
+    "stationarity and separable throughput are empirical candidate response rules",
+    "no globally identified Hilbert representation or cross-experiment transfer of intrinsic generator",
+    "no fresh confirmation",
+    "additive event model requires common event definitions; consistency does not prove the hardware counting semantics"
+  ]
+}

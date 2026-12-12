@@ -16,11 +16,13 @@ We use real experimental data from quantum and classical optical interactions to
 
 For finite-rank observable compositions, we prove that a finite set of sufficiently informative measurements determines the generating operations up to a change of coordinates, allowing prediction of arbitrarily many unmeasured compositions. Our implementation recovered 40 hidden linear programs and predicted 4,000 unseen compositions to numerical precision.
 
-On real optical data, a shared learned operation predicts quantum coincidence contrast on held-out scans with a mean absolute error of 0.127, compared with 0.162 for a shared autoregressive baseline and 0.568 for a constant baseline. Both learned models receive the same initial calibration samples. The classical autoregressive baseline performs slightly better than our model. These results demonstrate a route from observations to generative functions; the intrinsic laws connecting different experimental domains remain to be discovered.
+Our v13 partial reconstruction predicts entire withheld polarization-resolved photon arrival-time distributions from shared spectral and local marginal functions. Mean total variation error falls from 0.04642 for a separable spectrum to 0.03900 (16% relative improvement), without target calibration. The strongest conditional-independence explanation accounts for the gain; the proposed extra correlation transfer fails. Earlier fringe predictions lose to a sinusoidal baseline. The intrinsic laws connecting experimental domains remain to be discovered.
 
-The [dataset inventory](experiments/datasets.md) links all five experimental archives and explains their roles. Three inform the current field; nonlinear three-input interference and Delft electron-spin Bell data are reserved for further compositional and cross-apparatus tests.
+The [dataset inventory](experiments/datasets.md) links all five experimental archives and explains their roles. Four inform the current partial reconstruction; nonlinear position scans and Delft outcomes remain reserved.
 
 ## Research program
+
+We pursue two goals: discover the laws underlying reality and learn how to discover them systematically. Prioritize experiments that advance both within a practical computational budget. See the [three selection gates](experiments/generative_field_methodology.md#experiment-selection-three-mandatory-gates).
 
 Discover the shared rules underlying interference and joint correlations, derive Hilbert geometry from their relational invariants, and investigate how geometry, causal structure, matter, and forces emerge. Generate only the parts of the field needed by an observational lens, allowing a compact program to describe potentially infinite structure.
 

@@ -8,6 +8,16 @@ The goal is to discover the simple rules generating the one physical field from 
 
 The proposal extends the existing single-field architecture. The v11 artifact extends v10's partial constraints with an implemented finite-rank observable generator recovery engine. See [the concrete discovery algorithm, recovery theorem and executed tests](discovery_methodology.md). General nonlinear, typed branching and wavelet synthesis remain unimplemented and unqualified.
 
+## Experiment selection: three mandatory gates
+
+Our two goals are to discover the intrinsic relationships generating physical phenomena and to develop a repeatable general method for discovering those relationships. Prioritize an experiment only if all three gates pass:
+
+1. **Physical insight and predictive power:** identify a discriminating prediction or unresolved relational structure, test the simplest adequate explanations, and state what success or failure would teach us beyond prior art.
+2. **Generalizable discovery:** identify the reusable discovery mechanism, recovery conditions, independent controls and path to transfer. A task-specific fit or known-result reproduction alone is insufficient.
+3. **Computational tractability:** specify a practical time, data and memory budget and stopping condition. Prefer bounded discriminating tests and exact reductions over open-ended searches.
+
+Record the hypothesis, comparison baselines, held-out observations, expected transferable result, budget and stopping criterion before execution. After execution report both scientific and methodological outcomes, actual cost and remaining limits. Passing the selection gates does not guarantee experimental success. Negative results can be informative; preserve them. Routine regression checks are supporting work, not independent research discoveries.
+
 ## Candidate grammar
 
 | Mechanism | Empirical motivation to investigate | Discovery target |

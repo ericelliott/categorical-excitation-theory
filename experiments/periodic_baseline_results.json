@@ -1,0 +1,28 @@
+{
+  "frequencies_rad_per_nominal_step": {
+    "shared": {
+      "classical": 0.3776726385713449,
+      "quantum": 0.3776726385713449
+    },
+    "separate": {
+      "classical": 0.4074026740653553,
+      "quantum": 0.3699565499864475
+    }
+  },
+  "validation_mae": {
+    "shared": {
+      "classical": 0.169372263217989,
+      "quantum": 0.10796598004545302
+    },
+    "separate": {
+      "classical": 0.02794250963027815,
+      "quantum": 0.05143631647728181
+    }
+  },
+  "selected": "separate",
+  "test_mae": {
+    "classical": 0.02261961521924756,
+    "quantum": 0.0559330126475478
+  },
+  "qualification": "prior development scans; same eight calibration points; no target-dependent frequency fitting"
+}

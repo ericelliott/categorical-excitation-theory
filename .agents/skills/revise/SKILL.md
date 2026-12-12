@@ -24,3 +24,7 @@ Rebuild only through the common reconstruction pipeline. Prefer removing unsuppo
 Repair the shared presentation and semantic realization, not individual backtest predictors. Use measured recurrence, alternative-path relations, scale behavior and compatible diagrams to propose or reject primitives. Prefer simpler typed compositions and supported restrictions; preserve unresolved weights, seeds, relations and metrics. Rebuild the Hilbert representation where justified. Freeze the revised program, invalidate caches from prior versions, verify direct versus lazy refinement and demand-order consistency, and score independent predictions. Keep proposed but unimplemented mechanisms clearly labeled.
 
 Use the observable generator recovery protocol to revise the central candidate program from measured blocks. Request discriminating compositions when the observable basis is incomplete; preserve feasible alternatives rather than manufacturing missing entries. Relearn on development observations only, freeze the revised artifact, and retest independent continuations and equal-information baselines. Do not present a proposed macro as implemented library compression.
+
+## Research priorities
+
+Require all three experiment selection gates in AGENTS.md before each new experiment or iteration: discriminating physical insight, reusable discovery mechanism, and a practical bounded resource budget. Preserve negative results and independently held-out data. Review actual predictive improvement, transfer, and resource use after execution; stop or redesign if a gate fails.

@@ -40,3 +40,7 @@ Add a mandatory architecture audit: verify that all available observations enter
 ## Observable generator discovery
 
 Verify measured Hankel blocks and rank conditions, independent continuation tests, numerical conditioning and model ambiguity. Audit proposed short relations against independent observations, and require compression accounting before claiming automatic abstraction learning. Verify active-query isolation and the finite candidate-set assumption. Check blind recovery, negative controls, equal-information baselines and all physical tests on the same imported frozen field. Do not mistake observable dimension for physical dimension.
+
+## Research priorities
+
+Require all three experiment selection gates in AGENTS.md before each new experiment or iteration: discriminating physical insight, reusable discovery mechanism, and a practical bounded resource budget. Preserve negative results and independently held-out data. Review actual predictive improvement, transfer, and resource use after execution; stop or redesign if a gate fails.

@@ -33,3 +33,7 @@ Each iteration must review the one-field architecture, assumption gate, and simp
 Follow [generative field reconstruction](../../../experiments/generative_field_methodology.md). Each iteration discovers or revises empirical constraints, synthesizes a candidate shared computational algebra, solves for its semantic and Hilbert realization, freezes one presentation, evaluates demanded sections and reviews accuracy, complexity, refinement consistency and transfer. Separate implementation checks from physical evidence. Stop at a partial presentation if the data do not identify a justified next rule. Do not invent a wavelet basis, monad semantics or recurrence to rescue a test.
 
 Run the executable [discovery protocol](../../../experiments/discovery_methodology.md) for implemented subsets. Review identifiability, then revise shared generators or request the most discriminating missing observations. Execute blind synthetic qualification, empirical transfer, and inherited regressions using one frozen physical artifact; preserve failures and stop at the supported observable subset.
+
+## Research priorities
+
+Require all three experiment selection gates in AGENTS.md before each new experiment or iteration: discriminating physical insight, reusable discovery mechanism, and a practical bounded resource budget. Preserve negative results and independently held-out data. Review actual predictive improvement, transfer, and resource use after execution; stop or redesign if a gate fails.
