@@ -18,6 +18,8 @@ For finite-rank observable compositions, we prove that a finite set of sufficien
 
 On real optical data, a shared learned operation predicts quantum coincidence contrast on held-out scans with a mean absolute error of 0.127, compared with 0.162 for a shared autoregressive baseline and 0.568 for a constant baseline. Both learned models receive the same initial calibration samples. The classical autoregressive baseline performs slightly better than our model. These results demonstrate a route from observations to generative functions; the intrinsic laws connecting different experimental domains remain to be discovered.
 
+The [dataset inventory](experiments/datasets.md) links all five experimental archives and explains their roles. Three inform the current field; nonlinear three-input interference and Delft electron-spin Bell data are reserved for further compositional and cross-apparatus tests.
+
 ## Research program
 
 Discover the shared rules underlying interference and joint correlations, derive Hilbert geometry from their relational invariants, and investigate how geometry, causal structure, matter, and forces emerge. Generate only the parts of the field needed by an observational lens, allowing a compact program to describe potentially infinite structure.

@@ -65,6 +65,10 @@ Learn the field. Move the lens. Predict the observation.
 - Evaluate genuine transfer with shared generators frozen. Report calibration observations separately. Test competing models and record rejected sharing hypotheses.
 - A failed or underdetermined candidate must remain labeled as such. Do not promote it to the validated base field. If a failed prediction cannot be resolved without inventing a constraint or consuming the remaining test evidence, stop and report the blocker.
 
+## Data provenance
+
+Maintain [the dataset inventory](experiments/datasets.md) and manuscript data-availability section. Record original source links and versions, archive hashes, measurement semantics, exclusions, calibration, actual split membership, and learning/evaluation roles. Distinguish incoming, executed empirical, synthetic and historical data. Register new observations before learning or scoring. Do not claim independently sealed data when published results or previous analyses have informed development.
+
 ## Backtest
 
 - Split empirical data before reconstruction, withholding entire configurations or experiments where possible. Fit preprocessing, field, lens maps and hyperparameters using training and validation data only.

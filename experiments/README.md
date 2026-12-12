@@ -2,6 +2,10 @@
 
 We use real measured classical and quantum optical interactions to discover the relational functions of one candidate world model. Three experimental archives supply interference and detector-count scans, frustrated-interference coincidences, and photonic coincidence and polarization-resolved arrival-time measurements. The shared reconstruction pipeline learns constraints and candidate operations from development observations, freezes the partial field, and predicts held-out observations through its lenses. Standard quantum equations are not used in this discovery pipeline.
 
+## Data availability
+
+The [dataset inventory](datasets.md) documents five archives, source links, fingerprints, learning roles and evaluation protocols. The nonlinear interference and Delft electron-spin archives are incoming and do not contribute to the results below.
+
 ## Results
 
 | Test | Result |

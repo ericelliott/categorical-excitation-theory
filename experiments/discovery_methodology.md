@@ -1,5 +1,7 @@
 # Recovering a lens-observable generative algebra
 
+The [dataset inventory](datasets.md) registers every empirical archive and documents its measured quantities, learning role and evaluation status. The proposed nonlinear and Delft tests must be distinguished from the executed v11 optical results.
+
 We investigate whether finite measurements of real physical interactions can reveal the rules generating the single timeless field. The recovery theorem establishes when a finite observable quotient can be learned from compositional measurements and predict unmeasured compositions. Its rank measures observable state complexity, not physical dimensionality. The first implementation targets composable word observations with a finite linear realization; more general monadic, nonlinear and typed branching algebras require additional discovery.
 
 ## Recovery theorem

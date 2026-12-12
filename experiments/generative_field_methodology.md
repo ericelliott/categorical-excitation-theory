@@ -1,5 +1,7 @@
 # Generative field reconstruction
 
+The [dataset inventory](datasets.md) registers every empirical archive and documents its measured quantities, learning role and evaluation status. The proposed nonlinear and Delft tests must be distinguished from the executed v11 optical results.
+
 ## Target
 
 The goal is to discover the simple rules generating the one physical field from real observations of physical interactions. We begin with measured classical and quantum optical interference, photon coincidences, and polarization-resolved arrival-time distributions. The reconstruction engine learns a candidate generative world model from their relational constraints. A lens selects the observations to predict, possibly at finite resolution. Every physical backtest queries the same frozen reconstruction. Quantum mechanics serves as an independent benchmark.

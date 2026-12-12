@@ -368,6 +368,26 @@ The mass of the empty pattern is not identified by these moments. If only the fu
 \paragraph{Single-field reconstruction discipline.}
 All empirical observations constrain one hypothesized field. Seek simple composable generators and relations before choosing a Hilbert realization. Additional complexity requires mathematical necessity or independently tested predictive benefit. Reconstruct through one shared pipeline and freeze the resulting artifact before using its lenses for prediction. Distinguish conditional completion from wholly unseen configurations and record all inputs. The three existing optical archives provide development evidence only. The conditional fourfold bounds in the hyperentanglement data are already implied by a triple-coincidence upper bound; no additional predictive credit follows from the more elaborate solver. No nontrivial shared cross-apparatus generator has been established.
 
+\subsection{Empirical datasets and data availability}
+We learn candidate relational functions from measured physical interactions. The repository's \href{https://github.com/ericelliott/categorical-excitation-theory/blob/main/experiments/datasets.md}{dataset inventory} records source links, local filenames, archive hashes, measurement semantics and evaluation partitions. Three publicly archived optical datasets inform the v11 reconstruction:
+\begin{itemize}
+\item Fast quantum interferometry with energy-entangled photons \cite{datafast}: classical singles, quantum coincidence scans and exposure measurements. Scan IDs 0--7 train, 8--10 select rank and 11--13 test with eight initial calibration samples. Exposure observations up to one second train the rate hypothesis; longer exposures test it.
+\item Bell inequality violation in frustrated interference \cite{datafrustrated}: 1,184 records of settings, singles, twofold and fourfold counts. The first 896 records inform compatible-event constraints; the remaining 288 evaluate fourfold bounds conditional on measured lower-order counts.
+\item Photonic hyperentanglement in polarisation and frequency \cite{datahyper}: minus-preparation coincidence scans constrain local event geometry; plus-preparation scans test conditional bounds (594 records each). The 36 time-of-flight histograms are aggregated into nine polarization basis-pair blocks; eight train the throughput hypothesis and RL/RL is withheld.
+\end{itemize}
+These are development data; selected measurement schemas are used, not all archived measurements. The resulting apparatus-response hypotheses do not yet establish intrinsic cross-apparatus transfer.
+
+Two additional datasets are reserved for future investigation and contribute no numerical result to v11:
+\begin{itemize}
+\item Experimental higher-order interference in a nonlinear triple slit \cite{datahoi}: measured optical output power under eight combinations of three inputs, repeated acquisitions and position scans. Complete cycles and positions will be partitioned before model selection to test effective higher-order response and compositional generalization. For a subset response $m(S)$ the third-order contrast is
+\[
+I_3=m(ABC)-m(AB)-m(AC)-m(BC)+m(A)+m(B)+m(C)-m(\varnothing).
+\]
+A nonzero contrast in a nonlinear interaction does not imply a violation of the Born rule. Accompanying simulations are excluded from empirical learning.
+\item Hensen et al.'s Delft electron-spin Bell experiment \cite{datadelft}: 4,746 candidate event records containing heralding detections, local settings, readout detections and validity markers. We reserve the eligible trial outcomes for evaluation of a frozen cross-apparatus correlation model, with published event-selection and readout criteria fixed before scoring. Candidate records are not all valid trials. No outcomes were analyzed during archive registration. Earlier pilots used published Delft summaries, so this is not a blinded experiment or wholly unknown published result. The transfer candidate must exclude Delft-derived parameters. Merely recovering the published Bell statistic or checking a bound is not a prediction of joint outcomes.
+\end{itemize}
+The new evaluation protocols remain unexecuted. Historical quantum-model fits are excluded from v11; synthetic recovery tests and ideal quantum benchmarks are distinguished from experimental field learning.
+
 \subsection{Synthesis of the generating program}
 Reconstruction is a program-synthesis problem. Maintain a single shared candidate presentation $P$, including its semantics, any justified boundary conditions, and its admissible lens family. Use all eligible development observations to discover constraints, not just to fit coefficients within a fixed apparatus-specific function. Keep independent evaluation outcomes sealed until scoring.
 \begin{enumerate}
@@ -441,7 +461,7 @@ A valid empirical realization must specify a fixed source, a map from experiment
 
 The immediate task is to discover the shared generating algebra, its monadic composition, recurrence and refinement relations, and a compatible Hilbert realization from empirical constraints. The v11 partial reconstruction implements finite-rank observable generator recovery and conditional lazy aggregation. General generative synthesis, intrinsic cross-apparatus generators and the physical refinement algebra remain open. Derive the admissible observation family, contextual probability, quantization, effective dimensionality and Lorentz symmetry, particle properties, conservation laws and gravitational dynamics. Known physical results are benchmarks for explanatory compression. Distinguishing empirical predictions are required to discriminate between empirically inequivalent models.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{maclane} S. Mac Lane, \emph{Categories for the Working Mathematician}, 2nd ed., Springer, 1998.
 \bibitem{lenses} J. N. Foster et al., Combinators for bidirectional tree transformations, ACM Transactions on Programming Languages and Systems 29(3), 2007.
 \bibitem{bell} J. S. Bell, On the Einstein Podolsky Rosen paradox, Physics 1, 195--200, 1964.
@@ -452,5 +472,10 @@ The immediate task is to discover the shared generating algebra, its monadic com
 \bibitem{wolframcombinators} S. Wolfram, Combinators: A Centennial View, 2021, \url{https://arxiv.org/abs/2103.12811}.
 \bibitem{wolframruliad} S. Wolfram, The concept of the ruliad, 2021, \url{https://wolframinstitute.org/output/the-concept-of-the-ruliad}.
 \bibitem{balle2014} B. Balle, X. Carreras, F. M. Luque and A. Quattoni, Spectral learning of weighted automata: A forward-backward perspective, \emph{Machine Learning} 96, 33--63, 2014, \url{https://doi.org/10.1007/s10994-013-5416-x}.
+\bibitem{datafast} Fast quantum interferometry with energy-entangled photons [Dataset], Dryad. \url{https://doi.org/10.5061/dryad.1rn8pk154}.
+\bibitem{datafrustrated} Bell inequality violation in frustrated interference [Dataset], Dryad. \url{https://doi.org/10.5061/dryad.7m0cfxq59}.
+\bibitem{datahyper} Supporting data for Photonic hyperentanglement in polarisation and frequency via joint spectrum shaping [Dataset], Zenodo. \url{https://zenodo.org/records/18833943}.
+\bibitem{datahoi} Raw data for Experimental Higher-Order Interference in a Nonlinear Triple Slit [Dataset], Zenodo. \url{https://doi.org/10.5281/zenodo.5775886}.
+\bibitem{datadelft} B. Hensen et al., Loophole-free Bell-inequality violation using electron spins separated by 1.3 kilometres [Dataset], 4TU.ResearchData, 2015. \url{https://doi.org/10.4121/uuid:6e19e9b2-4a2d-40b5-8dd3-a660bf3c0a31}.
 \end{thebibliography}
 \end{document}
