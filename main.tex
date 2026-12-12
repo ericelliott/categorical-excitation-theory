@@ -474,6 +474,33 @@ We use the 36 time-of-flight histograms in the hyperentanglement archive, with 7
 \paragraph{v12 negative controls.}
 A calibrated sinusoidal baseline achieves classical and quantum contrast MAE $0.02262$ and $0.05593$, beating the earlier shared rank-three shift model. This excludes the inference of shared physical laws from its improvement over autoregression. On 21 held-out nonlinear fixed-position cycles, the third-order subset contrast is positive on every cycle (mean $57.22$ mW); the inferred fixed additive-amplitude Gram matrices are not positive semidefinite. This tests an effective apparatus-response hypothesis, not quantum mechanics. A learned third-order correction yields conditional MAE $13.77$ mW against $57.22$ mW pairwise and $13.54$ mW unconditional training-mean baseline. The correction fails the simpler baseline. The v12 report preserves these negative comparisons.
 
+\subsection{Cross-section geometry and the missing contextual bridge}
+The Torus Conjecture motivates recovering relations that no individual section exposes. The following conditional result characterizes exactly what two overlapping positive Gram charts identify. Positive semidefinite completion is established mathematics \cite{grone1984}; the bipartite correlator geometry is also established \cite{masanes2003}. We use these as an identifiability and experimental-design tool for the CET reconstruction, not as a derivation of quantum theory or a claim of new matrix theory.
+
+\begin{proposition}[Residual cross-section ambiguity and bridge recovery]
+Suppose two finite real Gram charts share a common anchor Gram matrix $H\succeq0$. Write $X,Y$ for their left and right anchor cross-Grams, and $A,B$ for their within-chart Grams. Assume both local block matrices are positive semidefinite. Define
+\[
+A-XH^+X^\top=LL^\top,\qquad
+B-YH^+Y^\top=RR^\top,
+\]
+with full-column-rank factors $L,R$ of ranks $r,s$. Then, without a bound on the ambient dimension, the admissible cross-Grams are exactly
+\[
+C=XH^+Y^\top+LKR^\top,\qquad \|K\|_{\mathrm{op}}\le1 .
+\]
+For a scalar linear demand $\langle W,C\rangle_F$, the sharp unconditioned half-width is $\|L^\top W R\|_*$ (nuclear norm). Given exact bridge observations with weights $W_i$, if the feasible set contains a contraction strictly inside the operator norm unit ball, a target demand is identified if and only if $L^\top W R$ belongs to the span of $L^\top W_iR$. In particular $rs$ independent scalar bridges are necessary and sufficient to identify the whole cross-Gram in the interior; a smaller number may identify a particular demand. At the boundary fewer observations can suffice.
+\end{proposition}
+\begin{proof}
+Project both charts onto the common anchor span. Their projected cross-Gram is $XH^+Y^\top$; the remaining within-chart Grams are the two Schur residuals. Positive semidefiniteness of the joint residual block is equivalent to the representation $LKR^\top$ with $K$ a contraction: the range conditions follow from positivity, and congruence by left inverses of $L,R$ reduces the block to $\left(\begin{smallmatrix}I&K\\K^\top&I\end{smallmatrix}\right)\succeq0$, equivalent to $\|K\|_{\mathrm{op}}\le1$. Conversely that block is positive, so the construction gives a joint Gram realization. Maximizing a linear demand over contractions gives the nuclear norm by singular value decomposition. After bridge measurements, the feasible differences annihilate their coefficient span. If the target coefficient belongs to this span, its value is a fixed linear combination of the measured values and the known projected term. Otherwise its orthogonal residual is nonzero. Perturb an interior feasible contraction in both directions along that residual, sufficiently little to preserve the contraction bound. Both completions match every bridge observation but give different target values. Full-column rank makes $K\mapsto LKR^\top$ injective, giving the count $rs$.
+\end{proof}
+
+The proof does not establish that physical measurements directly supply these Grams. If such a representation is independently justified, one may select rank-increasing bridge demands using only their coefficient vectors, stop when the desired target lies in their span, and predict the target by linear combination rather than fitting another chart. With noisy observations one must bound uncertainty and conditioning; the exact interior result does not justify treating measured rank as exact. For complex charts the analogous Hermitian completion requires complex conjugation and real-linear accounting for observed quantities.
+
+\paragraph{Compact countermodels and the Delft decision.}
+Even a positive global geometry with fixed source, compatible marginals and lawful lenses does not identify contextual joint correlations. On two independent fair signs $u,v$, Alice's two readouts are $u,v$ and Bob's are either $u,v$ or $-u,-v$. Both fields have zero local means, identical within-party Gram $I_2$, the same finite generative structure and positive probabilities; their cross-Grams are $I_2$ and $-I_2$. Under a symmetric sign encoding the presentations have equal description cost. Lens selection is pure and leaves the source unchanged. In the absence of an optical-to-spin linking constraint, either model can also be adjoined by a product to any compatible optical reconstruction without changing its optical observations. This is a countermodel to identifiability, not a qualified unified field. The present premises do not choose a contextual joint law for Delft, even granting stronger local Gram information than available. We therefore do not open Delft outcomes or manufacture a point prediction from a simplicity preference.
+
+\paragraph{Executable qualification.}
+A bounded synthetic control generates 64 hidden Gram geometries with residual ranks one through four and anchor ranks zero through three, including singular anchor matrices. From within-chart and anchor measurements the solver chooses rank-increasing cross pairs, recovering the hidden contraction with exactly $rs$ scalar bridges. All 1,280 sampled additional linear demands agree within maximum normalized absolute error $3.75\times10^{-11}$. In every case removing the final independent bridge leaves two distinct feasible completions, demonstrated numerically by nullspace perturbations. Sharp single-entry bounds agree to $2.67\times10^{-15}$. The run takes 1.12 seconds wall time and about 97 MB peak RSS. This is exact-hypothesis algorithm qualification, not new empirical confirmation. The v13 field is unchanged. A physical experiment requires independently calibrated cross-chart observations that constrain the missing bridge; otherwise the frozen reconstruction has no identified Delft joint prediction.
+
 \section{Research program}
 \begin{conjecture}
 Physical matter, interactions and causal geometry arise from excitation invariants within one timeless relational field, observed through admissible parametric categorical lenses.
@@ -484,6 +511,9 @@ The immediate task is to discover the shared generating algebra, its monadic com
 
 \subsection{Research objectives and experiment selection}
 We pursue two complementary objectives: discover intrinsic relationships that explain and predict physical phenomena, and develop a repeatable general mathematical and computational method for discovering those relationships. Prioritize experiments only when they offer discriminating physical insight, advance a reusable discovery mechanism, and are computationally tractable within an explicit practical budget. Predeclare competing hypotheses, controls, held-out observations, recovery conditions, cost and stopping criteria; report actual results on both objectives and resource usage. Known physics serves as an independent control. Reproduction alone is insufficient; informative failures are retained. These are research-priority criteria, not additional physical axioms.
+
+\paragraph{Central qualification: explanatory compression.}
+A qualified advance toward the universal generator must replace previously independent descriptions with reusable intrinsic relations, or extend predictive scope with lower total description cost than competing independent descriptions at matched scope and precision. Count the complete executable generator, parameters, boundary data, lens and apparatus maps, retained empirical chart functions and residual coding under a stated encoding and noise model. Require independently tested predictive benefit or a discriminating prediction at equal or lower cost. Byte-level compression, a common interface and accumulating independent response functions do not establish intrinsic unity. Absolute description length may increase as the scope expands; what matters is replacement or reuse of structure relative to the alternatives. Equally compact candidates with different predictions require discriminating observations, not a simplicity-based point estimate. Report computational cost separately.
 
 \begin{thebibliography}{99}
 \bibitem{maclane} S. Mac Lane, \emph{Categories for the Working Mathematician}, 2nd ed., Springer, 1998.
@@ -501,5 +531,7 @@ We pursue two complementary objectives: discover intrinsic relationships that ex
 \bibitem{datahyper} Supporting data for Photonic hyperentanglement in polarisation and frequency via joint spectrum shaping [Dataset], Zenodo. \url{https://zenodo.org/records/18833943}.
 \bibitem{datahoi} Raw data for Experimental Higher-Order Interference in a Nonlinear Triple Slit [Dataset], Zenodo. \url{https://doi.org/10.5281/zenodo.5775886}.
 \bibitem{datadelft} B. Hensen et al., Loophole-free Bell-inequality violation using electron spins separated by 1.3 kilometres [Dataset], 4TU.ResearchData, 2015. \url{https://doi.org/10.4121/uuid:6e19e9b2-4a2d-40b5-8dd3-a660bf3c0a31}.
+\bibitem{grone1984} R. Grone, C. R. Johnson, E. M. S\'a and H. Wolkowicz, Positive definite completions of partial Hermitian matrices, Linear Algebra and its Applications 58, 109--124, 1984.
+\bibitem{masanes2003} L. Masanes, Necessary and sufficient condition for quantum-generated correlations, 2003, \url{https://arxiv.org/abs/quant-ph/0309137}.
 \end{thebibliography}
 \end{document}

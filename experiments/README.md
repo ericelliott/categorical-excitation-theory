@@ -6,6 +6,10 @@ We use real measured classical and quantum optical interactions to discover the 
 
 The [dataset inventory](datasets.md) documents five archives, source links, fingerprints, learning roles and evaluation protocols. The nonlinear fixed-position data inform v12; Delft outcomes and nonlinear position scans remain reserved.
 
+## Contextual bridge audit
+
+[Proof, controls and qualification](bridge/report.md) · [Executable](bridge/bridge.py) · [Results](bridge/results.json). We stop adding apparatus-specific chart data. The exact positive-Gram overlap calculation identifies the missing cross-section contractions and the number of independent bridge measurements needed to identify them in the interior. The 64 hidden-geometry controls validate the numerical method; no new physical law or real-data predictive improvement is claimed. Delft outcomes are untouched. The existing v13 artifact is unchanged.
+
 ## Current v13 reconstruction
 
 [Protocol](v13/protocol.md) · [Report and mathematical construction](v13/report.md) · [Frozen field](base_field_v13_partial.json) · [Held-out results](v13/results.json)

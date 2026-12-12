@@ -1,0 +1,17 @@
+{
+  "seed": 20261212,
+  "hidden_geometries": 64,
+  "unseen_linear_demands": 1280,
+  "maximum_normalized_error": 3.744984183873257e-11,
+  "maximum_sharp_bound_error": 2.6645352591003757e-15,
+  "ambiguous_one_fewer_bridge_cases": 64,
+  "maximum_witness_gap": 0.9091139825705589,
+  "compact_countermodels_cross_moments": [
+    "I",
+    "-I"
+  ],
+  "seconds": 0.08350023099956161,
+  "wall_seconds": 1.12,
+  "peak_rss_kib": 96780,
+  "scope": "synthetic exact controls; no Delft or other physical outcomes read"
+}

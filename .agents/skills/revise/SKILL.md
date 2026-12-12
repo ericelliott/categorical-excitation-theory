@@ -28,3 +28,7 @@ Use the observable generator recovery protocol to revise the central candidate p
 ## Research priorities
 
 Require all three experiment selection gates in AGENTS.md before each new experiment or iteration: discriminating physical insight, reusable discovery mechanism, and a practical bounded resource budget. Preserve negative results and independently held-out data. Review actual predictive improvement, transfer, and resource use after execution; stop or redesign if a gate fails.
+
+## Explanatory compression qualification
+
+Apply the central explanatory compression criterion in AGENTS.md. Audit total description cost at matched scope and precision, including all learned chart data, parameters and readouts. Require demonstrated generator reuse or replacement of independent descriptions and nontrivial predictive evidence. Do not add chart functions to rescue a failed model. When equally compact programs are observationally equivalent on development data but differ on the target, report ambiguity and identify discriminating bridge observations before using reserved outcomes.

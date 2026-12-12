@@ -24,6 +24,10 @@ The [dataset inventory](experiments/datasets.md) links all five experimental arc
 
 We pursue two goals: discover the laws underlying reality and learn how to discover them systematically. Prioritize experiments that advance both within a practical computational budget. See the [three selection gates](experiments/generative_field_methodology.md#experiment-selection-three-mandatory-gates).
 
+**Central qualification: explanatory compression.** The generator must replace independent descriptions with reusable intrinsic rules and improve predictions relative to simpler alternatives at matched scope and total description cost. Accumulating empirical charts is not evidence of a unified field.
+
+The [contextual bridge audit](experiments/bridge/report.md) proves what additional overlap measurements can identify joint geometry, and why equally compact fields can disagree on joint outcomes. Delft remains reserved: no justified cross-apparatus bridge has been identified.
+
 Discover the shared rules underlying interference and joint correlations, derive Hilbert geometry from their relational invariants, and investigate how geometry, causal structure, matter, and forces emerge. Generate only the parts of the field needed by an observational lens, allowing a compact program to describe potentially infinite structure.
 
 [Mathematical framework and proofs](main.tex) · [Experiments and results](experiments/README.md) · [Generative field methodology](experiments/generative_field_methodology.md) · [Executable discovery protocol](experiments/discovery_methodology.md)
