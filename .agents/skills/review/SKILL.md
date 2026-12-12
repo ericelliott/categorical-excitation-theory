@@ -25,3 +25,7 @@ Rank issues by severity, evidence, root cause, minimal fix and regression risk.
 Return issues, check results, evidence, and status (candidate, blocked, or qualified). Previously inspected results are development evidence only.
 
 - Audit naturality equations, diagram typing, anchors, gauge freedoms, rank and residuals. Verify that independent empirical paths, not imposed identities or telescoping ratios, support composition. Reject shared transformations that degrade held-out predictions; do not treat a least-squares solution of inconsistent equations as exact naturality.
+
+## Single-field reconstruction requirement
+
+Add a mandatory architecture audit: verify that all available observations enter shared constraint discovery or have explicit exclusion reasons; trace each prediction through the imported field's generators, relations, Hilbert construction and lens. Verify the artifact hash before and after each test. Audit the complexity of every additional rule, calibration and readout. Compare against the simplest adequate bound and independent physical/statistical baselines. Reject experiment-specific fitting and disguised lookup tables. Distinguish conditional bounds, out-of-band predictions, and fresh confirmation.
