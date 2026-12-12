@@ -29,4 +29,4 @@ A planar section through a torus can reveal two disconnected circles, even thoug
 
 [Mathematical framework and proofs](main.tex) · [Experiments and methodology](experiments/README.md) · [Generative field reconstruction](experiments/generative_field_methodology.md)
 
-The current v10 artifact is a partial local constraint reconstruction. The generative conjecture and demand-driven synthesis pipeline are not yet empirically established.
+The v11 partial field implements finite-rank observable generator recovery. It recovered 40 hidden finite linear programs and tested conditional optical response extrapolation through one frozen artifact. General program synthesis, physical branching semantics, intrinsic Hilbert geometry and wavelet generation remain discovery targets. See [the recovery theorem and executable discovery protocol](experiments/discovery_methodology.md).

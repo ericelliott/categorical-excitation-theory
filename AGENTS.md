@@ -29,6 +29,14 @@ Learn the field. Move the lens. Predict the observation.
 - Schrödinger's cat is an analogy for unresolved contextual observation, not a derivation of measurement or a claim that observation creates reality. Require the discovered algebra to predict interference, contextual joint correlations and refinement behavior without importing QM into the generator.
 - See [generative field methodology](experiments/generative_field_methodology.md) for the synthesis and validation protocol.
 
+## Executable discovery and identifiability
+
+- Use the [observable generator recovery protocol](experiments/discovery_methodology.md) for justified composable observations. Construct measured prefix-suffix and shifted Hankel blocks, infer generator actions through rank factorization, and validate independent continuations. The exact theorem requires a complete finite-rank observable basis; missing blocks, noisy ranks and nonlinear models remain unresolved hypotheses.
+- Propose reusable abstractions from equivalent compositional actions; verify independent relations and count complete program description length. A proposed relation is not yet a compressed program. Do not hard-code expected physical formulas.
+- Where candidate programs disagree, choose admissible new observations by predictive discrimination, record counterexamples, and update the central candidate set. Keep final evaluation sealed. A finite candidate set does not guarantee inclusion of the true algebra.
+- Validate each implemented discovery mechanism with hidden generating programs, independent controls, unseen compositions, refinement consistency, and empirical transfer. Keep synthetic qualification distinct from physical confirmation. Compare validation-selected baselines with equal information.
+- Every current physical backtest imports the same v11-or-later partial field and selects a lens; synthetic oracle tests qualify the algorithm rather than introducing separate physical fields.
+
 ## Construct the base field
 
 - Maintain one versioned relational field reconstructed jointly from all compatible empirical training datasets. Preserve prior observations and provenance when incorporating new data.

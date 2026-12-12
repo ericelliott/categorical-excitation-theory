@@ -1,0 +1,22 @@
+{
+  "field_hash": "167b9e54f84355a7fb2fb12ba0889241795d7d038b58aff164c53d35f57231ea",
+  "rank": 3,
+  "heldout": {
+    "classical": {
+      "mae": 0.13671686770396732,
+      "constant": 0.3035465834914416,
+      "persistence": 0.311246778131136,
+      "n": 99,
+      "ar_baseline": 0.1299224054521345
+    },
+    "quantum": {
+      "mae": 0.12705122606841843,
+      "constant": 0.5678042180504819,
+      "persistence": 0.9099611532994795,
+      "n": 99,
+      "ar_baseline": 0.16239776931381927
+    }
+  },
+  "max_nominal_step_deviation": 0.0023000000000000104,
+  "qualification": "conditional new-scan response extrapolation; development evidence; no intrinsic unification"
+}

@@ -4,7 +4,7 @@
 
 One field: the denotation of a compact, recursively composable relational program. The reconstruction engine synthesizes that program from empirical constraints. A lens evaluates a demanded section, possibly at finite resolution. No experimental backtest creates a field or fits a local generator.
 
-The proposal extends the existing single-field architecture. The v10 artifact remains a partial constraint presentation; the generative synthesis engine has not yet been implemented or qualified.
+The proposal extends the existing single-field architecture. The v11 artifact extends v10's partial constraints with an implemented finite-rank observable generator recovery engine. See [the concrete discovery algorithm, recovery theorem and executed tests](discovery_methodology.md). General nonlinear, typed branching and wavelet synthesis remain unimplemented and unqualified.
 
 ## Candidate grammar
 

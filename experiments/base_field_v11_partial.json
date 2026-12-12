@@ -1,0 +1,305 @@
+{
+  "status": "partial candidate; no cross-apparatus intrinsic law established",
+  "inherited_constraints": {
+    "status": "one partial relational constraint presentation; no identified global Hilbert metric or unified physical field",
+    "sha256": [
+      "ab1edd1d929e83e7b30152a4bda11929f13d655633d0cb3c789fec6a4c44fe4b",
+      "50191ae617faa7c7c804c6818b30908402156f52a75613d73f3964767178187c",
+      "a521b5d28653b50565900138201a3f3e93d42b853850c053a1351eb9909e0952"
+    ],
+    "archives": [
+      "data.zip",
+      "doi_10_5061_dryad_7m0cfxq59__v20250718.zip",
+      "dataset.zip"
+    ],
+    "rates": [
+      33448.72864321608,
+      32439.417085427136,
+      32116.18592964824,
+      29825.27638190955,
+      16202.658291457286,
+      19111.96984924623,
+      18113.50753768844,
+      13999.236180904523
+    ],
+    "response": [
+      15.474287929768044,
+      -0.0051771823093545236,
+      -0.08024860496757835,
+      -0.015558200120380731,
+      -0.02779332855836981
+    ],
+    "rules": {
+      "nonnegative_additive_measure": "compatible local event inclusion and refinement; intersection bounds by feasible atom masses; local GNS from any feasible measure",
+      "stationary_exposure_candidate": "mu(t)=r*t, empirical apparatus hypothesis",
+      "separable_throughput_candidate": "log N_ij = u_i+v_j, empirical apparatus hypothesis, not intrinsic field law"
+    },
+    "train": {
+      "exposure_records": 700,
+      "optical_containment_checks": 2296,
+      "optical_violations": 0,
+      "frustrated_records": 896,
+      "frustrated_infeasible": 0,
+      "hom_minus_records": 594,
+      "hom_minus_infeasible": 0,
+      "hom_local_gns_rank_range": [
+        14,
+        15
+      ],
+      "tof_training_blocks": 8
+    },
+    "split": {
+      "exposure": "<=1s train, >1s test",
+      "frustrated": "rows 0:896 train; 896:1184 conditional test",
+      "hom": "minus train, plus conditional test",
+      "tof": "all except RL/RL train"
+    },
+    "unknown": [
+      "global mixed moments / cross-apparatus intertwiners",
+      "unseen-context joint count law",
+      "fundamental geometry"
+    ],
+    "scope": "selected documented count schemas, other archive members preserved by reference; not a reconstruction of every measurement",
+    "confirmation": "all archives previously inspected; development only"
+  },
+  "shift_program": {
+    "alphabet": [
+      "shift"
+    ],
+    "matrices": [
+      [
+        [
+          0.9427065959089947,
+          0.2843517668580362,
+          0.019673953110588484
+        ],
+        [
+          -0.3525595706811274,
+          0.9355747639008524,
+          0.09115299747422365
+        ],
+        [
+          0.055862356527803095,
+          -0.4053019501556443,
+          0.9709524880212436
+        ]
+      ]
+    ],
+    "beta": [
+      -1.0776491107531938,
+      -2.3136626100736515,
+      -1.3514518953369938
+    ],
+    "alpha": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "encoder": [
+    [
+      -0.040117373554168625,
+      -0.10127208677413718,
+      -0.27255598436398404
+    ],
+    [
+      -0.063298009735639,
+      -0.08350233756669415,
+      -0.08976361610259086
+    ],
+    [
+      -0.08018390254375832,
+      -0.05368607222471864,
+      0.05068607250788434
+    ],
+    [
+      -0.0883948654039346,
+      -0.01596015146743151,
+      0.12704748923573517
+    ],
+    [
+      -0.08673756190459492,
+      0.0242341834011839,
+      0.1272448180572563
+    ],
+    [
+      -0.07545724722419235,
+      0.061129274236549264,
+      0.05133750113176561
+    ],
+    [
+      -0.05614049842038888,
+      0.08948330349393478,
+      -0.08907605051320075
+    ],
+    [
+      -0.031601282157393364,
+      0.105234911650152,
+      -0.2717732212959787
+    ]
+  ],
+  "width": 8,
+  "rank": 3,
+  "archive_sha256": "ab1edd1d929e83e7b30152a4bda11929f13d655633d0cb3c789fec6a4c44fe4b",
+  "split": "IDs 0-7 train, 8-10 validation, 11-13 test in each chart; first 8 points conditional calibration",
+  "singular_values": [
+    26.862404371963613,
+    22.84600509154825,
+    4.958437799451147,
+    0.4767740242224531,
+    0.3077257186416892,
+    0.2916592222409428,
+    0.2900162738045765,
+    0.259828103966419
+  ],
+  "validation": [
+    {
+      "rank": 1,
+      "metrics": {
+        "classical": {
+          "mae": 0.3891260289326822,
+          "constant": 0.33570622087242125,
+          "persistence": 0.28300949068979625,
+          "n": 99
+        },
+        "quantum": {
+          "mae": 0.581089260152512,
+          "constant": 0.6758352961384303,
+          "persistence": 0.7506796264597421,
+          "n": 99
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "metrics": {
+        "classical": {
+          "mae": 0.4832918466333454,
+          "constant": 0.33570622087242125,
+          "persistence": 0.28300949068979625,
+          "n": 99
+        },
+        "quantum": {
+          "mae": 0.4558055664407588,
+          "constant": 0.6758352961384303,
+          "persistence": 0.7506796264597421,
+          "n": 99
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "metrics": {
+        "classical": {
+          "mae": 0.16123321743781382,
+          "constant": 0.33570622087242125,
+          "persistence": 0.28300949068979625,
+          "n": 99
+        },
+        "quantum": {
+          "mae": 0.13177963740518991,
+          "constant": 0.6758352961384303,
+          "persistence": 0.7506796264597421,
+          "n": 99
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "metrics": {
+        "classical": {
+          "mae": 0.1846808315709834,
+          "constant": 0.33570622087242125,
+          "persistence": 0.28300949068979625,
+          "n": 99
+        },
+        "quantum": {
+          "mae": 0.1309728085699696,
+          "constant": 0.6758352961384303,
+          "persistence": 0.7506796264597421,
+          "n": 99
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "metrics": {
+        "classical": {
+          "mae": 0.1733970780296923,
+          "constant": 0.33570622087242125,
+          "persistence": 0.28300949068979625,
+          "n": 99
+        },
+        "quantum": {
+          "mae": 0.14393667792428524,
+          "constant": 0.6758352961384303,
+          "persistence": 0.7506796264597421,
+          "n": 99
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "metrics": {
+        "classical": {
+          "mae": 0.1736956221144626,
+          "constant": 0.33570622087242125,
+          "persistence": 0.28300949068979625,
+          "n": 99
+        },
+        "quantum": {
+          "mae": 0.1440120419873835,
+          "constant": 0.6758352961384303,
+          "persistence": 0.7506796264597421,
+          "n": 99
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "metrics": {
+        "classical": {
+          "mae": 0.17371847442183205,
+          "constant": 0.33570622087242125,
+          "persistence": 0.28300949068979625,
+          "n": 99
+        },
+        "quantum": {
+          "mae": 0.14330399855842488,
+          "constant": 0.6758352961384303,
+          "persistence": 0.7506796264597421,
+          "n": 99
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "metrics": {
+        "classical": {
+          "mae": 0.17417906930342433,
+          "constant": 0.33570622087242125,
+          "persistence": 0.28300949068979625,
+          "n": 99
+        },
+        "quantum": {
+          "mae": 0.14407722992321087,
+          "constant": 0.6758352961384303,
+          "persistence": 0.7506796264597421,
+          "n": 99
+        }
+      }
+    }
+  ],
+  "nominal_step": 0.05,
+  "ar_baseline": [
+    0.0028641892715464217,
+    0.10939440567828818,
+    -0.013330963810226838,
+    0.06876668132992048,
+    0.057074292505245906,
+    -0.3081907468650146,
+    -0.3494080713329604,
+    -0.02456166510762,
+    1.4422382828576767
+  ]
+}

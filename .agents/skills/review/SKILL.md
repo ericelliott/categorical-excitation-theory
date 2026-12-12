@@ -36,3 +36,7 @@ Add a mandatory architecture audit: verify that all available observations enter
 - Audit monad composition and algebra of alternatives; do not treat monad laws as physical evidence or signed weights as a measurement law. Check recurrence uniqueness or report competing fixed points.
 - Verify lazy evaluation against compatible direct and refined readouts, different demand orders, cold and warm caches, and certified convergence or error bounds. A refinement index is not a fundamental clock. No target leakage through cached values, conditioning or readout calibration.
 - Test shared generators on held-out compositions, resolutions, experiments and contextual joint observations. Compare with simpler ablations and record empirical limits. Do not qualify a compact program without independent predictive support.
+
+## Observable generator discovery
+
+Verify measured Hankel blocks and rank conditions, independent continuation tests, numerical conditioning and model ambiguity. Audit proposed short relations against independent observations, and require compression accounting before claiming automatic abstraction learning. Verify active-query isolation and the finite candidate-set assumption. Check blind recovery, negative controls, equal-information baselines and all physical tests on the same imported frozen field. Do not mistake observable dimension for physical dimension.

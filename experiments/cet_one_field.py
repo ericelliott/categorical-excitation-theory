@@ -130,8 +130,8 @@ def build(root,path):
     field={'status':'one partial relational constraint presentation; no identified global Hilbert metric or unified physical field','sha256':[digest(root/n) for n in NAMES],'archives':list(NAMES),'rates':rates.tolist(),'response':response.tolist(),'rules':{'nonnegative_additive_measure':'compatible local event inclusion and refinement; intersection bounds by feasible atom masses; local GNS from any feasible measure','stationary_exposure_candidate':'mu(t)=r*t, empirical apparatus hypothesis','separable_throughput_candidate':'log N_ij = u_i+v_j, empirical apparatus hypothesis, not intrinsic field law'},'train':{'exposure_records':sum(len(exp[t]) for t in ts),'optical_containment_checks':nopt,'optical_violations':violations,'frustrated_records':len(fitfi),'frustrated_infeasible':nfi,'hom_minus_records':nhom,'hom_minus_infeasible':nbad,'hom_local_gns_rank_range':[min(rank),max(rank)],'tof_training_blocks':len(ij)},'split':{'exposure':'<=1s train, >1s test','frustrated':'rows 0:896 train; 896:1184 conditional test','hom':'minus train, plus conditional test','tof':'all except RL/RL train'},'unknown':['global mixed moments / cross-apparatus intertwiners','unseen-context joint count law','fundamental geometry'],'scope':'selected documented count schemas, other archive members preserved by reference; not a reconstruction of every measurement','confirmation':'all archives previously inspected; development only'}
     Path(path).write_text(json.dumps(field,indent=2)+'\n');return field
 
-def test(root,path,out):
-    exp,opt,fi,hom,tof=counts(root);f=Field.load(path);l=Lens(f,('exposure',0.));before=digest(path)
+def test(root,path,out,field=None):
+    exp,opt,fi,hom,tof=counts(root);f=Field.load(path) if field is None else field;l=Lens(f,('exposure',0.));before=digest(path)
     assert f.provenance==tuple(digest(root/n) for n in NAMES)
     assert l.set(l.get())==l and l.set(('exposure',1.)).set(('exposure',2.))==l.set(('exposure',2.))
     assert l.set(('exposure',3.)).field is f

@@ -1,0 +1,218 @@
+{
+  "seed": 20261213,
+  "cases": [
+    {
+      "hidden_dimension": 1,
+      "recovered_dimension": 1,
+      "max_error": 2.710505431213761e-20,
+      "relation_case": 0,
+      "macro_found": true,
+      "aggregate_error": 1.734723475976807e-18,
+      "refinement_error": 1.734723475976807e-18,
+      "condition": 1.0
+    },
+    {
+      "hidden_dimension": 1,
+      "recovered_dimension": 1,
+      "max_error": 2.7755575615628914e-17,
+      "relation_case": 1,
+      "macro_found": true,
+      "aggregate_error": 1.457167719820518e-16,
+      "refinement_error": 0.0,
+      "condition": 1.0
+    },
+    {
+      "hidden_dimension": 1,
+      "recovered_dimension": 1,
+      "max_error": 9.317362419797304e-21,
+      "relation_case": 2,
+      "macro_found": true,
+      "aggregate_error": 1.0842021724855044e-18,
+      "refinement_error": 5.421010862427522e-20,
+      "condition": 1.0
+    },
+    {
+      "hidden_dimension": 1,
+      "recovered_dimension": 1,
+      "max_error": 3.9898639947466563e-17,
+      "relation_case": 3,
+      "macro_found": true,
+      "aggregate_error": 8.326672684688674e-17,
+      "refinement_error": 3.469446951953614e-18,
+      "condition": 1.0
+    },
+    {
+      "hidden_dimension": 1,
+      "recovered_dimension": 1,
+      "max_error": 1.5612511283791264e-17,
+      "relation_case": 4,
+      "macro_found": null,
+      "aggregate_error": 2.2122780046608215e-18,
+      "refinement_error": 1.3234889800848443e-23,
+      "condition": 1.0
+    },
+    {
+      "hidden_dimension": 2,
+      "recovered_dimension": 2,
+      "max_error": 1.3877787807814457e-16,
+      "relation_case": 0,
+      "macro_found": true,
+      "aggregate_error": 5.10702591327572e-15,
+      "refinement_error": 2.220446049250313e-16,
+      "condition": 3.5902813740329056
+    },
+    {
+      "hidden_dimension": 2,
+      "recovered_dimension": 2,
+      "max_error": 6.418476861114186e-17,
+      "relation_case": 1,
+      "macro_found": true,
+      "aggregate_error": 6.207057437479513e-18,
+      "refinement_error": 8.131516293641283e-20,
+      "condition": 3.4400488070953195
+    },
+    {
+      "hidden_dimension": 2,
+      "recovered_dimension": 2,
+      "max_error": 1.942890293094024e-16,
+      "relation_case": 2,
+      "macro_found": true,
+      "aggregate_error": 1.0451708942760263e-16,
+      "refinement_error": 9.107298248878237e-18,
+      "condition": 4.198140447954556
+    },
+    {
+      "hidden_dimension": 2,
+      "recovered_dimension": 2,
+      "max_error": 1.214306433183765e-17,
+      "relation_case": 3,
+      "macro_found": true,
+      "aggregate_error": 5.273559366969494e-16,
+      "refinement_error": 0.0,
+      "condition": 1.7214366789730877
+    },
+    {
+      "hidden_dimension": 2,
+      "recovered_dimension": 2,
+      "max_error": 6.661338147750939e-16,
+      "relation_case": 4,
+      "macro_found": null,
+      "aggregate_error": 7.105427357601002e-14,
+      "refinement_error": 3.552713678800501e-15,
+      "condition": 2.067464644178846
+    },
+    {
+      "hidden_dimension": 3,
+      "recovered_dimension": 3,
+      "max_error": 8.326672684688674e-16,
+      "relation_case": 0,
+      "macro_found": true,
+      "aggregate_error": 1.6431300764452317e-14,
+      "refinement_error": 4.440892098500626e-16,
+      "condition": 23.401950524201837
+    },
+    {
+      "hidden_dimension": 3,
+      "recovered_dimension": 3,
+      "max_error": 2.0816681711721685e-17,
+      "relation_case": 1,
+      "macro_found": true,
+      "aggregate_error": 4.218847493575595e-15,
+      "refinement_error": 0.0,
+      "condition": 7.849857965340522
+    },
+    {
+      "hidden_dimension": 3,
+      "recovered_dimension": 3,
+      "max_error": 6.730727086790012e-16,
+      "relation_case": 2,
+      "macro_found": true,
+      "aggregate_error": 6.661338147750939e-16,
+      "refinement_error": 1.1102230246251565e-16,
+      "condition": 6.410903943221004
+    },
+    {
+      "hidden_dimension": 3,
+      "recovered_dimension": 3,
+      "max_error": 2.7755575615628914e-17,
+      "relation_case": 3,
+      "macro_found": true,
+      "aggregate_error": 5.551115123125783e-16,
+      "refinement_error": 2.220446049250313e-16,
+      "condition": 10.890626464651772
+    },
+    {
+      "hidden_dimension": 3,
+      "recovered_dimension": 3,
+      "max_error": 5.377642775528102e-17,
+      "relation_case": 4,
+      "macro_found": null,
+      "aggregate_error": 2.220446049250313e-16,
+      "refinement_error": 0.0,
+      "condition": 4.0297426690510605
+    },
+    {
+      "hidden_dimension": 4,
+      "recovered_dimension": 4,
+      "max_error": 1.9949319973733282e-17,
+      "relation_case": 0,
+      "macro_found": true,
+      "aggregate_error": 3.684552662974738e-15,
+      "refinement_error": 6.938893903907228e-18,
+      "condition": 5.5836477645397835
+    },
+    {
+      "hidden_dimension": 4,
+      "recovered_dimension": 4,
+      "max_error": 2.3852447794681098e-17,
+      "relation_case": 1,
+      "macro_found": true,
+      "aggregate_error": 1.1796119636642288e-15,
+      "refinement_error": 6.938893903907228e-18,
+      "condition": 4.224648215483366
+    },
+    {
+      "hidden_dimension": 4,
+      "recovered_dimension": 4,
+      "max_error": 2.3852447794681098e-18,
+      "relation_case": 2,
+      "macro_found": true,
+      "aggregate_error": 5.551115123125783e-17,
+      "refinement_error": 1.1102230246251565e-16,
+      "condition": 15.306429391114103
+    },
+    {
+      "hidden_dimension": 4,
+      "recovered_dimension": 4,
+      "max_error": 1.0842021724855044e-17,
+      "relation_case": 3,
+      "macro_found": true,
+      "aggregate_error": 5.134781488891349e-16,
+      "refinement_error": 2.7755575615628914e-17,
+      "condition": 17.060498543108398
+    },
+    {
+      "hidden_dimension": 4,
+      "recovered_dimension": 4,
+      "max_error": 4.85722573273506e-16,
+      "relation_case": 4,
+      "macro_found": null,
+      "aggregate_error": 1.0436096431476471e-14,
+      "refinement_error": 0.0,
+      "condition": 2.7103803065304097
+    }
+  ],
+  "active_queries": [
+    [
+      [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      0.12409999999999996
+    ]
+  ],
+  "active_survivors": 1,
+  "active_heldout_error": 1.5959455978986625e-16
+}

@@ -1,8 +1,12 @@
 # Generative field reconstruction
 
-The proposed [generative synthesis and lazy evaluation methodology](generative_field_methodology.md) extends the single-field architecture: synthesize one program from empirical relational constraints, construct its justified Hilbert realization, and evaluate demanded sections through frozen lenses. It is not implemented in v10. Monadic composition, recurrence, and wavelet-like refinement are candidate mechanisms to be tested, not established physical laws.
+The proposed [generative synthesis and lazy evaluation methodology](generative_field_methodology.md) extends the single-field architecture: synthesize one program from empirical relational constraints, construct its justified Hilbert realization, and evaluate demanded sections through frozen lenses. The [v11 discovery implementation and recovery protocol](discovery_methodology.md) implements finite-rank observable generator recovery, short-relation discovery, active discrimination and conditional lazy aggregation. It does not yet implement general monadic or wavelet synthesis.
 
-## Current empirical reconstruction (v10)
+## Current empirical reconstruction (v11)
+
+Use [cet_discover.py](cet_discover.py) to build and test [the v11 partial field](base_field_v11_partial.json). See [empirical results](empirical_results.json), [synthetic seed one](synthetic_results.json), [synthetic seed two](synthetic_results_seed2.json), and [inherited regression results](regression_results.json). Reproduction commands and split definitions are in [discovery methodology](discovery_methodology.md).
+
+## Historical empirical reconstruction (v10)
 
 The current candidate is [one partial relational constraint presentation](base_field_v10_partial.json). The reconstruction and prediction interface is [cet_one_field.py](cet_one_field.py). See [development results](cet_one_field_results.json) and [methodology revision](cet_methodology_revision.md). It is not an identified global physical field.
 
