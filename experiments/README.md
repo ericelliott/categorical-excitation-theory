@@ -1,6 +1,20 @@
-# Generative field reconstruction
+# Empirical discovery and experiments
 
-The proposed [generative synthesis and lazy evaluation methodology](generative_field_methodology.md) extends the single-field architecture: synthesize one program from empirical relational constraints, construct its justified Hilbert realization, and evaluate demanded sections through frozen lenses. The [v11 discovery implementation and recovery protocol](discovery_methodology.md) implements finite-rank observable generator recovery, short-relation discovery, active discrimination and conditional lazy aggregation. It does not yet implement general monadic or wavelet synthesis.
+We use real measured classical and quantum optical interactions to discover the relational functions of one candidate world model. Three experimental archives supply interference and detector-count scans, frustrated-interference coincidences, and photonic coincidence and polarization-resolved arrival-time measurements. The shared reconstruction pipeline learns constraints and candidate operations from development observations, freezes the partial field, and predicts held-out observations through its lenses. Standard quantum equations are not used in this discovery pipeline.
+
+## Results
+
+| Test | Result |
+| --- | --- |
+| Hidden linear programs | 40 recovered; 4,000 unseen compositions predicted to numerical precision |
+| Quantum coincidence contrast | MAE 0.12705; autoregressive baseline 0.16240 |
+| Classical detector contrast | MAE 0.13672; autoregressive baseline 0.12992 |
+| Unseen polarization block, total counts | 2.35% relative error; constant baseline 5.13% |
+| Conditional fourfold coincidence bounds | 882/882 covered; 24 point-identified; simpler count constraints explain the bounds |
+
+The contrast tests use eight initial samples per held-out scan for both models. Count bounds use measured lower-order counts from the target context. The archived results are development evidence; the physical generator connecting the experimental domains remains unidentified.
+
+The [generative field methodology](generative_field_methodology.md) and [executable discovery protocol](discovery_methodology.md) describe the construction, proof conditions, splits, baselines and limitations.
 
 ## Current empirical reconstruction (v11)
 
@@ -8,7 +22,7 @@ Use [cet_discover.py](cet_discover.py) to build and test [the v11 partial field]
 
 ## Historical empirical reconstruction (v10)
 
-The current candidate is [one partial relational constraint presentation](base_field_v10_partial.json). The reconstruction and prediction interface is [cet_one_field.py](cet_one_field.py). See [development results](cet_one_field_results.json) and [methodology revision](cet_methodology_revision.md). It is not an identified global physical field.
+The earlier candidate is [one partial relational constraint presentation](base_field_v10_partial.json). The reconstruction and prediction interface is [cet_one_field.py](cet_one_field.py). See [development results](cet_one_field_results.json) and [methodology revision](cet_methodology_revision.md). It is not an identified global physical field.
 
 With the three original archives in DATA_DIR (filenames listed in the script), run:
 

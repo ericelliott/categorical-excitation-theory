@@ -1,6 +1,6 @@
 # Recovering a lens-observable generative algebra
 
-The physical field remains one immutable denotation. A finite observable realization is a quotient of its relational structure, not a claim that its physical dimension is finite. The first implementation targets composable word observations with a finite linear realization; more general monadic, nonlinear and typed branching algebras require additional discovery.
+We investigate whether finite measurements of real physical interactions can reveal the rules generating the single timeless field. The recovery theorem establishes when a finite observable quotient can be learned from compositional measurements and predict unmeasured compositions. Its rank measures observable state complexity, not physical dimensionality. The first implementation targets composable word observations with a finite linear realization; more general monadic, nonlinear and typed branching algebras require additional discovery.
 
 ## Recovery theorem
 

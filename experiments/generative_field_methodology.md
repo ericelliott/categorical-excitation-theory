@@ -2,7 +2,7 @@
 
 ## Target
 
-One field: the denotation of a compact, recursively composable relational program. The reconstruction engine synthesizes that program from empirical constraints. A lens evaluates a demanded section, possibly at finite resolution. No experimental backtest creates a field or fits a local generator.
+The goal is to discover the simple rules generating the one physical field from real observations of physical interactions. We begin with measured classical and quantum optical interference, photon coincidences, and polarization-resolved arrival-time distributions. The reconstruction engine learns a candidate generative world model from their relational constraints. A lens selects the observations to predict, possibly at finite resolution. Every physical backtest queries the same frozen reconstruction. Quantum mechanics serves as an independent benchmark.
 
 The proposal extends the existing single-field architecture. The v11 artifact extends v10's partial constraints with an implemented finite-rank observable generator recovery engine. See [the concrete discovery algorithm, recovery theorem and executed tests](discovery_methodology.md). General nonlinear, typed branching and wavelet synthesis remain unimplemented and unqualified.
 

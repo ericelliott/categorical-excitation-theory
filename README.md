@@ -1,32 +1,25 @@
 # Categorical Excitation Theory (CET)
 
-CET proposes that all physical phenomena are excitations of a single, timeless, potentially infinite-dimensional relational field. Matter, forces, and spacetime emerge from its intrinsic relational structure.
+CET proposes that all physical phenomena are excitations of a single, timeless, potentially infinite-dimensional relational field. Matter, forces, space, and time emerge from its intrinsic relationships. A handful of composable rules may generate the complexity of the universe.
 
-## A generative field
+## Observable reality
 
-The Generative Field Conjecture proposes that a handful of composable rules defines the field's potentially infinite relational structure. The field is the mathematical denotation of the generating program. Monadic composition expresses relational alternatives; recurrence and wavelet-like refinement are candidate mechanisms for generating structure across scales. A lens can demand only the relevant part of that structure. Lazy evaluation leaves the field unchanged and introduces no fundamental clock.
+A planar section through a torus can reveal two disconnected circles even though the torus is connected. Likewise, phenomena that appear separate within our observable reality may share an underlying relational structure. This is the intuition behind the Torus Conjecture and a possible geometric explanation for quantum nonseparability.
 
-The primitives, their equations, refinement structure and Hilbert geometry are empirical discovery targets.
+We model observations as parametric categorical lenses onto this field. Changing the lens selects another section of the same reality. Apparent dynamics arise from relationships between sections, with time an unprivileged dimensional axis.
 
-## The parametric categorical lens
+## Learning the field from observations
 
-Observable reality is a parameterized cross-section of the field. A categorical lens selects the cross-section; its setter selects another without altering the field. Cross-sections may themselves be high-dimensional. Time is an unprivileged dimensional axis.
+Can we discover the rules that generate reality from measurements of a small part of it?
 
-A planar section through a torus can reveal two disconnected circles, even though the torus is connected. Likewise, phenomena that appear separate within our observable reality may share an underlying relational structure.
+We use real experimental data from quantum and classical optical interactions to learn a single underlying world model. Measured interference, photon coincidences, and polarization-resolved arrival-time distributions constrain the field's relational structure. We discover reusable operations and their invariants, compose them into a generative model, and test its predictions through lenses on held-out observations. Quantum mechanics provides an independent benchmark; its equations are not inputs to the discovery engine.
+
+For finite-rank observable compositions, we prove that a finite set of sufficiently informative measurements determines the generating operations up to a change of coordinates, allowing prediction of arbitrarily many unmeasured compositions. Our implementation recovered 40 hidden linear programs and predicted 4,000 unseen compositions to numerical precision.
+
+On real optical data, a shared learned operation predicts quantum coincidence contrast on held-out scans with a mean absolute error of 0.127, compared with 0.162 for a shared autoregressive baseline and 0.568 for a constant baseline. Both learned models receive the same initial calibration samples. The classical autoregressive baseline performs slightly better than our model. These results demonstrate a route from observations to generative functions; the intrinsic laws connecting different experimental domains remain to be discovered.
 
 ## Research program
 
-- Discover a compact computational algebra from measured relational invariants, including alternative-path composition, recurrence and refinement.
-- Construct a compatible Hilbert realization and a lazy, resolution-aware observation interface from the discovered relations.
-- Freeze one shared generating program; every CET backtest must import it and predict through its lenses.
-- Formalize composable observation lenses and their compatibility.
-- Recover apparent dynamics from variation across lens parameters.
-- Infer relational structure from invariants across observations.
-- Derive geometry, causal structure, matter, and forces.
-- Test the resulting predictions against established quantum and relativistic observations.
+Discover the shared rules underlying interference and joint correlations, derive Hilbert geometry from their relational invariants, and investigate how geometry, causal structure, matter, and forces emerge. Generate only the parts of the field needed by an observational lens, allowing a compact program to describe potentially infinite structure.
 
-## Manuscript
-
-[Mathematical framework and proofs](main.tex) · [Experiments and methodology](experiments/README.md) · [Generative field reconstruction](experiments/generative_field_methodology.md)
-
-The v11 partial field implements finite-rank observable generator recovery. It recovered 40 hidden finite linear programs and tested conditional optical response extrapolation through one frozen artifact. General program synthesis, physical branching semantics, intrinsic Hilbert geometry and wavelet generation remain discovery targets. See [the recovery theorem and executable discovery protocol](experiments/discovery_methodology.md).
+[Mathematical framework and proofs](main.tex) · [Experiments and results](experiments/README.md) · [Generative field methodology](experiments/generative_field_methodology.md) · [Executable discovery protocol](experiments/discovery_methodology.md)
