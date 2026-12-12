@@ -8,6 +8,16 @@ Use [review](.agents/skills/review/SKILL.md), [revise](.agents/skills/revise/SKI
 
 Learn the field. Move the lens. Predict the observation.
 
+## One field, one reconstruction pipeline
+
+- CET posits exactly one physical field. All observations constrain the same reconstruction; experimental charts describe observational access. Partial constraints do not imply separate physical fields or establish that the global structure is identified.
+- Use all eligible development observations to discover and validate shared constraints, preserving provenance, calibration, uncertainties and reasons for excluding incompatible or unparsed measurements. Seal evaluation outcomes until predictions have been scored; then incorporate them in a later version.
+- Discover the smallest justified collection of reusable generators and relations. Compose those functions to construct the Hilbert representation. Derive the inner product from positive relational functionals where supported. Leave unidentified relations and mixed moments unresolved.
+- Favor a handful of simple rules as a research preference, not an assumed numerical cap or physical axiom. Additional complexity must resolve a specific defect and demonstrate independent predictive benefit or mathematical necessity. Include field, lens, apparatus and residual complexity in comparisons. Do not add degrees of freedom simply to make tests pass.
+- Only the shared reconstruction pipeline may write a new field version. Every CET backtest must import the same frozen field and predictive interface. No backtest-specific fitting, field construction or fallback interpolation. Separate labeled benchmarks may fit on the training split.
+- Distinguish predictions conditional on other target-setting measurements from genuinely unobserved configurations. Record all conditioning inputs. A software composition identity is not empirical confirmation.
+- Compare against the simplest sufficient rule. A constraint solver earns no new predictive credit when a simpler inequality implies the same bound. Require nontrivial shared intrinsic structure and independently tested transfer before qualifying the reconstruction as a physical field.
+
 ## Construct the base field
 
 - Maintain one versioned relational field reconstructed jointly from all compatible empirical training datasets. Preserve prior observations and provenance when incorporating new data.
