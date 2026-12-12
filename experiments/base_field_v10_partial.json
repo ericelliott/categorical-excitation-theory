@@ -1,0 +1,62 @@
+{
+  "status": "one partial relational constraint presentation; no identified global Hilbert metric or unified physical field",
+  "sha256": [
+    "ab1edd1d929e83e7b30152a4bda11929f13d655633d0cb3c789fec6a4c44fe4b",
+    "50191ae617faa7c7c804c6818b30908402156f52a75613d73f3964767178187c",
+    "a521b5d28653b50565900138201a3f3e93d42b853850c053a1351eb9909e0952"
+  ],
+  "archives": [
+    "data.zip",
+    "doi_10_5061_dryad_7m0cfxq59__v20250718.zip",
+    "dataset.zip"
+  ],
+  "rates": [
+    33448.72864321608,
+    32439.417085427136,
+    32116.18592964824,
+    29825.27638190955,
+    16202.658291457286,
+    19111.96984924623,
+    18113.50753768844,
+    13999.236180904523
+  ],
+  "response": [
+    15.474287929768044,
+    -0.0051771823093545236,
+    -0.08024860496757835,
+    -0.015558200120380731,
+    -0.02779332855836981
+  ],
+  "rules": {
+    "nonnegative_additive_measure": "compatible local event inclusion and refinement; intersection bounds by feasible atom masses; local GNS from any feasible measure",
+    "stationary_exposure_candidate": "mu(t)=r*t, empirical apparatus hypothesis",
+    "separable_throughput_candidate": "log N_ij = u_i+v_j, empirical apparatus hypothesis, not intrinsic field law"
+  },
+  "train": {
+    "exposure_records": 700,
+    "optical_containment_checks": 2296,
+    "optical_violations": 0,
+    "frustrated_records": 896,
+    "frustrated_infeasible": 0,
+    "hom_minus_records": 594,
+    "hom_minus_infeasible": 0,
+    "hom_local_gns_rank_range": [
+      14,
+      15
+    ],
+    "tof_training_blocks": 8
+  },
+  "split": {
+    "exposure": "<=1s train, >1s test",
+    "frustrated": "rows 0:896 train; 896:1184 conditional test",
+    "hom": "minus train, plus conditional test",
+    "tof": "all except RL/RL train"
+  },
+  "unknown": [
+    "global mixed moments / cross-apparatus intertwiners",
+    "unseen-context joint count law",
+    "fundamental geometry"
+  ],
+  "scope": "selected documented count schemas, other archive members preserved by reference; not a reconstruction of every measurement",
+  "confirmation": "all archives previously inspected; development only"
+}

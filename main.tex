@@ -280,6 +280,27 @@ The zero transformation satisfies homogeneous naturality without describing a ca
 \paragraph{Empirical development audit.}
 Across three optical archives, stationary exposure scaling transfers to longer exposures within one apparatus, but count containment gives no useful point prediction for fourfold coincidences. Detector relabeling with a common fitted diagonal calibration worsens cross-preparation predictions. For complementary time-of-flight sections, training-only separable throughput calibration improves one aggregate prediction path and reduces inter-path disagreement, but some predicted counts remain negative. A finite linear shift representation learned from a training rectangle of fourfold counts fails to beat a constant baseline on an unseen row--column block. These tests reject promotion of the present partial reconstruction to a unified field. No independently calibrated morphism connecting the three apparatus domains has been identified. The archives have already informed development and cannot supply fresh confirmation.
 
+\subsection{Compatible-event reconstruction}
+\begin{proposition}[Event-pattern realization]
+For a finite compatible family of detector events indexed by $[d]$, write $m(S)$ for the intersection mass for each nonempty $S\subseteq[d]$. Define
+\[
+w(S)=\sum_{T\supseteq S}(-1)^{|T|-|S|}m(T).
+\]
+A nonnegative additive measure on nonempty event patterns realizes these moments if and only if every $w(S)\geq0$. Its indicator Gram matrix satisfies
+\[
+G_{ST}=m(S\cup T),\qquad G=Z\operatorname{diag}(w)Z^\top,
+\quad Z_{ST}=\mathbf{1}_{S\subseteq T}.
+\]
+The induced Hilbert representation has dimension equal to the number of positive pattern masses.
+\end{proposition}
+\begin{proof}
+The intersection masses satisfy $m(S)=\sum_{T\supseteq S}w(T)$. Finite M\"obius inversion gives the unique nonempty pattern masses. Nonnegativity is necessary and sufficient, since the nonnegative masses define a measure on the pattern set. The displayed Gram factorization follows by summing common pattern masses. The inclusion matrix is triangular with unit diagonal under a cardinality ordering, hence invertible; the rank equals the number of positive masses. Quotienting null directions gives the indicated Hilbert representation.
+\end{proof}
+The mass of the empty pattern is not identified by these moments. If only the full intersection is missing, each pattern mass is affine in that unknown; intersecting its nonnegativity inequalities gives sharp feasible bounds. The construction applies within a verified compatible event context and neither assumes a global classical outcome algebra nor establishes a global physical Hilbert metric.
+
+\paragraph{Single-field reconstruction discipline.}
+All empirical observations constrain one hypothesized field. Seek simple composable generators and relations before choosing a Hilbert realization. Additional complexity requires mathematical necessity or independently tested predictive benefit. Reconstruct through one shared pipeline and freeze the resulting artifact before using its lenses for prediction. Distinguish conditional completion from wholly unseen configurations and record all inputs. The three existing optical archives provide development evidence only. The conditional fourfold bounds in the hyperentanglement data are already implied by a triple-coincidence upper bound; no additional predictive credit follows from the more elaborate solver. No nontrivial shared cross-apparatus generator has been established.
+
 \section{Research program}
 \begin{conjecture}
 Physical matter, interactions and causal geometry arise from excitation invariants within one timeless relational field, observed through admissible parametric categorical lenses.

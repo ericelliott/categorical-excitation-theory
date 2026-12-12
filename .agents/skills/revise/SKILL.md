@@ -14,3 +14,7 @@ Report remaining blockers and do not promote an unqualified candidate to the bas
 Apply the assumption gate before optimization. Remove unsupported structure from the canonical reconstruction. Preserve independently labeled hypothesis tests. If admissible completions disagree on a prediction, record the competing completions or bounds rather than choosing a convenient fit.
 
 When reviewing mapping functions, solve naturality constraints jointly on independently justified diagrams. Preserve the solution space, test approximate compatibility against measured uncertainty, and test transfer on held-out paths. Do not force commuting diagrams or silently average inconsistent predictions.
+
+## Single-field reconstruction requirement
+
+Rebuild only through the common reconstruction pipeline. Prefer removing unsupported complexity to adding fitted functions. Discover and validate generators and relations before constructing their Hilbert representation. Preserve unresolved extensions. Move prediction logic into the shared field interface; backtests only provide lens parameters and score outcomes. Preserve failures and rerun ablations.

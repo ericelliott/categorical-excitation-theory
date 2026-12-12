@@ -1,3 +1,15 @@
+# Empirical reconstruction (v10)
+
+The current candidate is [one partial relational constraint presentation](base_field_v10_partial.json). The reconstruction and prediction interface is [cet_one_field.py](cet_one_field.py). See [development results](cet_one_field_results.json) and [methodology revision](cet_methodology_revision.md). It is not an identified global physical field.
+
+With the three original archives in DATA_DIR (filenames listed in the script), run:
+
+    python -m pip install numpy pandas scipy
+    python experiments/cet_one_field.py build DATA_DIR /tmp/cet-field.json
+    python experiments/cet_one_field.py test DATA_DIR /tmp/cet-field.json /tmp/cet-results.json
+
+To score the committed frozen candidate without reconstructing it, use the committed field JSON instead of /tmp/cet-field.json in the test command. The archive hashes and conditioning limitations are recorded in the artifacts. The earlier scripts below are historical benchmarks and development baselines, not the current CET prediction interface.
+
 # Quantum lens benchmarks
 
 ## Reproduction
